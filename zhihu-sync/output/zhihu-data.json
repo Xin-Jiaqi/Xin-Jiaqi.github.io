@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T19:24:00.056983+00:00",
+  "generated_at": "2026-11-28T18:01:40.758918+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -9,9 +9,9 @@
       "article": 64,
       "pin": 8
     },
-    "likes": 1427,
-    "favorites": 3357,
-    "comments": 112
+    "likes": 1428,
+    "favorites": 3360,
+    "comments": 113
   },
   "categories": [
     {
@@ -101,7 +101,7 @@
       "created_at": 1794836218,
       "created_date": "2026-11-16",
       "likes": 3,
-      "favorites": 3,
+      "favorites": 4,
       "comments": 0,
       "category": {
         "id": "other",
@@ -261,7 +261,7 @@
       "created_at": 1789892379,
       "created_date": "2026-09-20",
       "likes": 20,
-      "favorites": 41,
+      "favorites": 42,
       "comments": 1,
       "category": {
         "id": "symmetry",
@@ -1045,7 +1045,7 @@
       "created_at": 1779890721,
       "created_date": "2026-05-27",
       "likes": 16,
-      "favorites": 52,
+      "favorites": 53,
       "comments": 2,
       "category": {
         "id": "computational",
@@ -1382,7 +1382,7 @@
       "created_date": "2025-08-06",
       "likes": 15,
       "favorites": 40,
-      "comments": 0,
+      "comments": 1,
       "category": {
         "id": "symmetry",
         "label": "群论与对称性",
@@ -2180,7 +2180,7 @@
       "content_type": "article",
       "created_at": 1695027948,
       "created_date": "2023-09-18",
-      "likes": 31,
+      "likes": 32,
       "favorites": 37,
       "comments": 3,
       "category": {
