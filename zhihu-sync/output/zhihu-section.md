@@ -1,6 +1,6 @@
 ## Zhihu Creations（融合进 Posts & Notes）
 
-> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1427 赞 / 3357 藏 · 更新于 2026-11-27
+> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1428 赞 / 3360 藏 · 更新于 2026-11-28
 
 ### 铁电与极化 Ferroelectricity & Polarization（20 条）
 
@@ -23,7 +23,7 @@
 - [文献精析 双层堆叠铁电理论的两方面扩展](https://zhuanlan.zhihu.com/p/1940904670697615387) · 文章 · 2025-08-18 · 赞 6 · 藏 4
 - [想学习一下铁电、铁磁、超导方面的内容，求推荐？](https://www.zhihu.com/answer/3393364801) · 回答 · 2024-02-11 · 赞 4 · 藏 8
 - [铁电材料体光伏效应的shift current应该怎么理解？](https://www.zhihu.com/answer/3315158231) · 回答 · 2023-12-06 · 赞 28 · 藏 54
-- [文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y](https://zhuanlan.zhihu.com/p/656334259) · 文章 · 2023-09-18 · 赞 31 · 藏 37
+- [文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y](https://zhuanlan.zhihu.com/p/656334259) · 文章 · 2023-09-18 · 赞 32 · 藏 37
 
 ### 磁性斯格明子 Skyrmions & Magnetic Textures（3 条）
 
@@ -49,7 +49,7 @@
 ### 计算方法与软件 Computational Methods（12 条）
 
 - [Research Note：单层 SnS 的紧束缚模型 arXiv](https://zhuanlan.zhihu.com/p/2065777386583487695) · 文章 · 2026-07-29 · 赞 5 · 藏 16
-- [WannSymm 安装与使用教程](https://zhuanlan.zhihu.com/p/2043081520005505959) · 文章 · 2026-05-27 · 赞 16 · 藏 52
+- [WannSymm 安装与使用教程](https://zhuanlan.zhihu.com/p/2043081520005505959) · 文章 · 2026-05-27 · 赞 16 · 藏 53
 - [批量判断 CIF / POSCAR / VASP 结构文件的空间群、点群和晶系](https://zhuanlan.zhihu.com/p/2039095412498359945) · 文章 · 2026-05-16 · 赞 0 · 藏 4
 - [理论笔记|计算工具 何为energy above convex hull ？以及如何绘制 phase diagrams？](https://zhuanlan.zhihu.com/p/12898835960) · 文章 · 2024-12-17 · 赞 10 · 藏 32
 - [怎么样批量获取Materials Project的数据？](https://www.zhihu.com/answer/53175564036) · 回答 · 2024-12-11 · 赞 5 · 藏 5
@@ -67,7 +67,7 @@
 - [磁性点群是什么？和晶体学点群的区别是什么？](https://www.zhihu.com/answer/2088358549558772569) · 回答 · 2026-09-29 · 赞 6 · 藏 9
 - [Magnetic group 和 spin group：SOC 如何改变磁性对称性的语言](https://zhuanlan.zhihu.com/p/2088358402917507662) · 文章 · 2026-09-29 · 赞 3 · 藏 32
 - [群论在固体物理中的具体应用有哪些？](https://www.zhihu.com/answer/2085856676784124988) · 回答 · 2026-09-22 · 赞 23 · 藏 25
-- [物理生如何系统地学习必要的群论？](https://www.zhihu.com/answer/2085040442207425534) · 回答 · 2026-09-20 · 赞 20 · 藏 41
+- [物理生如何系统地学习必要的群论？](https://www.zhihu.com/answer/2085040442207425534) · 回答 · 2026-09-20 · 赞 20 · 藏 42
 - [群论在物理学中的应用有什么？](https://www.zhihu.com/answer/2084349060799113118) · 回答 · 2026-09-18 · 赞 16 · 藏 38
 - [群论在你的学科有什么应用？](https://www.zhihu.com/answer/2083321902756582634) · 回答 · 2026-09-15 · 赞 28 · 藏 37
 - [对称性指导与 AI 加速：面向反铁磁自旋电子学的插层过渡金属二硫属化合物设计](https://zhuanlan.zhihu.com/p/2082578508681954113) · 文章 · 2026-09-13 · 赞 2 · 藏 11
@@ -152,7 +152,7 @@
 
 ### 其他 Others（11 条）
 
-- [有没有一个系统化的材料性能的数据库？](https://www.zhihu.com/answer/2105776404671493854) · 回答 · 2026-11-16 · 赞 3 · 藏 3
+- [有没有一个系统化的材料性能的数据库？](https://www.zhihu.com/answer/2105776404671493854) · 回答 · 2026-11-16 · 赞 3 · 藏 4
 - [二维及层状材料数据库总览（2026）](https://zhuanlan.zhihu.com/p/2105775408599786019) · 文章 · 2026-11-16 · 赞 6 · 藏 16
 - [2022年了，魔角石墨烯还有前景吗？](https://www.zhihu.com/answer/2091192267449055022) · 回答 · 2026-10-07 · 赞 1 · 藏 0
 - [如何构建高质量材料数据库？](https://www.zhihu.com/answer/2089111245370701351) · 回答 · 2026-10-01 · 赞 2 · 藏 4
