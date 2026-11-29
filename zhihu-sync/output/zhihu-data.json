@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:01:40.758918+00:00",
+  "generated_at": "2026-11-29T18:36:52.246725+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -9,7 +9,7 @@
       "article": 64,
       "pin": 8
     },
-    "likes": 1428,
+    "likes": 1429,
     "favorites": 3360,
     "comments": 113
   },
@@ -405,7 +405,7 @@
       "created_at": 1787203328,
       "created_date": "2026-08-20",
       "likes": 1,
-      "favorites": 7,
+      "favorites": 6,
       "comments": 0,
       "category": {
         "id": "ferroelectrics",
@@ -1220,8 +1220,8 @@
       "content_type": "answer",
       "created_at": 1755528037,
       "created_date": "2025-08-18",
-      "likes": 31,
-      "favorites": 46,
+      "likes": 32,
+      "favorites": 47,
       "comments": 1,
       "category": {
         "id": "twod",
