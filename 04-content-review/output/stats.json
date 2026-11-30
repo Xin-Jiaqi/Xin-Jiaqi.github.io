@@ -1,10 +1,10 @@
 {
   "fetched_at": {
-    "fetched_at": "2026-11-23",
+    "fetched_at": "2026-11-30",
     "total": 131,
     "count": 131
   },
-  "as_of": "2026-11-23",
+  "as_of": "2026-11-30",
   "total": 131,
   "type_dist": {
     "answer": {
@@ -142,40 +142,40 @@
   },
   "global": {
     "n": 131,
-    "like_sum": 1422,
+    "like_sum": 1429,
     "like_mean": 10.9,
     "like_median": 6,
-    "fav_sum": 3347,
-    "fav_mean": 25.5,
+    "fav_sum": 3362,
+    "fav_mean": 25.7,
     "fav_median": 12,
-    "comment_sum": 112,
+    "comment_sum": 113,
     "comment_mean": 0.9,
     "fav_like_ratio": 2.35
   },
   "by_type": {
     "answer": {
       "n": 59,
-      "like_sum": 766,
+      "like_sum": 769,
       "like_mean": 13.0,
       "like_median": 7,
-      "fav_sum": 1875,
-      "fav_mean": 31.8,
+      "fav_sum": 1885,
+      "fav_mean": 31.9,
       "fav_median": 13,
-      "comment_sum": 39,
+      "comment_sum": 40,
       "comment_mean": 0.7,
       "fav_like_ratio": 2.45
     },
     "article": {
       "n": 64,
-      "like_sum": 624,
+      "like_sum": 628,
       "like_mean": 9.8,
       "like_median": 6.0,
-      "fav_sum": 1455,
-      "fav_mean": 22.7,
-      "fav_median": 12.0,
+      "fav_sum": 1460,
+      "fav_mean": 22.8,
+      "fav_median": 12.5,
       "comment_sum": 64,
       "comment_mean": 1,
-      "fav_like_ratio": 2.33
+      "fav_like_ratio": 2.32
     },
     "pin": {
       "n": 8,
@@ -197,7 +197,7 @@
       "type": "回答",
       "date": "2024-07",
       "like": 152,
-      "fav": 519,
+      "fav": 520,
       "comment": 15,
       "url": "https://www.zhihu.com/answer/3575313981",
       "cat": "工具教程",
@@ -209,7 +209,7 @@
       "type": "文章",
       "date": "2026-08",
       "like": 40,
-      "fav": 155,
+      "fav": 157,
       "comment": 3,
       "url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
       "cat": "工具教程",
@@ -221,7 +221,7 @@
       "type": "回答",
       "date": "2026-08",
       "like": 43,
-      "fav": 114,
+      "fav": 117,
       "comment": 0,
       "url": "https://www.zhihu.com/answer/2070819854018417107",
       "cat": "概念科普",
@@ -319,7 +319,7 @@
       "type": "回答",
       "date": "2024-07",
       "like": 152,
-      "fav": 519,
+      "fav": 520,
       "comment": 15,
       "url": "https://www.zhihu.com/answer/3575313981",
       "cat": "工具教程",
@@ -343,7 +343,7 @@
       "type": "回答",
       "date": "2026-08",
       "like": 43,
-      "fav": 114,
+      "fav": 117,
       "comment": 0,
       "url": "https://www.zhihu.com/answer/2070819854018417107",
       "cat": "概念科普",
@@ -355,7 +355,7 @@
       "type": "文章",
       "date": "2026-08",
       "like": 40,
-      "fav": 155,
+      "fav": 157,
       "comment": 3,
       "url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
       "cat": "工具教程",
@@ -411,27 +411,27 @@
     },
     {
       "rank": 9,
-      "title": "二维磁性材料有哪些可以研究的方向？",
+      "title": "二维材料的应用前景？",
       "type": "回答",
-      "date": "2026-08",
-      "like": 31,
-      "fav": 77,
-      "comment": 5,
-      "url": "https://www.zhihu.com/answer/2073761747710883157",
+      "date": "2025-08",
+      "like": 32,
+      "fav": 47,
+      "comment": 1,
+      "url": "https://www.zhihu.com/answer/1940905944943944747",
       "cat": "其他/随笔",
       "series": null
     },
     {
       "rank": 10,
-      "title": "二维材料的应用前景？",
-      "type": "回答",
-      "date": "2025-08",
-      "like": 31,
-      "fav": 46,
-      "comment": 1,
-      "url": "https://www.zhihu.com/answer/1940905944943944747",
-      "cat": "其他/随笔",
-      "series": null
+      "title": "文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y",
+      "type": "文章",
+      "date": "2023-09",
+      "like": 32,
+      "fav": 37,
+      "comment": 3,
+      "url": "https://zhuanlan.zhihu.com/p/656334259",
+      "cat": "论文解读",
+      "series": "文献精读系列"
     }
   ],
   "by_cat": {
@@ -440,70 +440,70 @@
       "like_sum": 577,
       "like_mean": 14.1,
       "like_median": 6,
-      "fav_sum": 1501,
-      "fav_mean": 36.6,
+      "fav_sum": 1505,
+      "fav_mean": 36.7,
       "fav_median": 9,
       "comment_sum": 59,
       "comment_mean": 1.4,
-      "fav_like_ratio": 2.6
+      "fav_like_ratio": 2.61
     },
     "概念科普": {
       "n": 44,
-      "like_sum": 478,
+      "like_sum": 480,
       "like_mean": 10.9,
       "like_median": 7.5,
-      "fav_sum": 1091,
-      "fav_mean": 24.8,
+      "fav_sum": 1097,
+      "fav_mean": 24.9,
       "fav_median": 15.5,
-      "comment_sum": 35,
+      "comment_sum": 36,
       "comment_mean": 0.8,
-      "fav_like_ratio": 2.28
+      "fav_like_ratio": 2.29
     },
     "论文解读": {
       "n": 24,
-      "like_sum": 162,
+      "like_sum": 164,
       "like_mean": 6.8,
       "like_median": 4.5,
-      "fav_sum": 381,
-      "fav_mean": 15.9,
-      "fav_median": 11.0,
+      "fav_sum": 384,
+      "fav_mean": 16,
+      "fav_median": 11.5,
       "comment_sum": 9,
       "comment_mean": 0.4,
-      "fav_like_ratio": 2.35
+      "fav_like_ratio": 2.34
     },
     "其他/随笔": {
       "n": 22,
-      "like_sum": 205,
-      "like_mean": 9.3,
+      "like_sum": 208,
+      "like_mean": 9.5,
       "like_median": 5.0,
-      "fav_sum": 374,
-      "fav_mean": 17,
+      "fav_sum": 376,
+      "fav_mean": 17.1,
       "fav_median": 9.5,
       "comment_sum": 9,
       "comment_mean": 0.4,
-      "fav_like_ratio": 1.82
+      "fav_like_ratio": 1.81
     }
   },
   "year_fav": {
     "2023": {
       "n": 10,
       "fav_sum": 391,
-      "like_sum": 193
+      "like_sum": 194
     },
     "2024": {
       "n": 31,
-      "fav_sum": 1220,
+      "fav_sum": 1221,
       "like_sum": 474
     },
     "2025": {
       "n": 22,
-      "fav_sum": 396,
-      "like_sum": 206
+      "fav_sum": 397,
+      "like_sum": 207
     },
     "2026": {
       "n": 68,
-      "fav_sum": 1340,
-      "like_sum": 549
+      "fav_sum": 1353,
+      "like_sum": 554
     }
   },
   "top_ratio": [
@@ -533,32 +533,32 @@
     },
     {
       "title": "给 Zotero 装上 DeepSeek-V4-Flash",
-      "fav": 155,
+      "fav": 157,
       "like": 40,
-      "ratio": 3.88
+      "ratio": 3.92
     }
   ],
   "recent90": {
     "n": 18,
-    "like_sum": 133,
-    "like_mean": 7.4,
+    "like_sum": 136,
+    "like_mean": 7.6,
     "like_median": 3.0,
-    "fav_sum": 279,
-    "fav_mean": 15.5,
-    "fav_median": 9.0,
+    "fav_sum": 286,
+    "fav_mean": 15.9,
+    "fav_median": 10.0,
     "comment_sum": 1,
     "comment_mean": 0.1,
     "fav_like_ratio": 2.1
   },
   "history": {
     "n": 113,
-    "like_sum": 1289,
+    "like_sum": 1293,
     "like_mean": 11.4,
     "like_median": 6,
-    "fav_sum": 3068,
+    "fav_sum": 3076,
     "fav_mean": 27.2,
     "fav_median": 12,
-    "comment_sum": 111,
+    "comment_sum": 112,
     "comment_mean": 1.0,
     "fav_like_ratio": 2.38
   },
@@ -568,10 +568,10 @@
       "type": "回答",
       "date": "2026-09-20",
       "like": 20,
-      "fav": 41,
+      "fav": 42,
       "cat": "概念科普",
       "series": "群论系列",
-      "fav_day": 0.65
+      "fav_day": 0.6
     },
     {
       "title": "群论在物理学中的应用有什么？",
@@ -581,17 +581,17 @@
       "fav": 38,
       "cat": "其他/随笔",
       "series": "群论系列",
-      "fav_day": 0.58
+      "fav_day": 0.53
     },
     {
       "title": "群论在你的学科有什么应用？",
       "type": "回答",
       "date": "2026-09-15",
-      "like": 26,
-      "fav": 35,
+      "like": 28,
+      "fav": 37,
       "cat": "其他/随笔",
       "series": "群论系列",
-      "fav_day": 0.51
+      "fav_day": 0.49
     },
     {
       "title": "二维拓扑材料的系统分类：对称性，拓扑态，材料数据库｜Science 2026",
@@ -601,7 +601,7 @@
       "fav": 32,
       "cat": "其他/随笔",
       "series": null,
-      "fav_day": 0.62
+      "fav_day": 0.54
     },
     {
       "title": "Magnetic group 和 spin group：SOC 如何改变磁性对称性的语言",
@@ -611,7 +611,7 @@
       "fav": 32,
       "cat": "概念科普",
       "series": null,
-      "fav_day": 0.59
+      "fav_day": 0.52
     },
     {
       "title": "群论在固体物理中的具体应用有哪些？",
@@ -621,17 +621,17 @@
       "fav": 25,
       "cat": "其他/随笔",
       "series": "群论系列",
-      "fav_day": 0.41
+      "fav_day": 0.37
     },
     {
       "title": "二维及层状材料数据库总览（2026）",
       "type": "文章",
       "date": "2026-11-16",
       "like": 6,
-      "fav": 15,
+      "fav": 16,
       "cat": "论文解读",
       "series": null,
-      "fav_day": 2.5
+      "fav_day": 1.23
     },
     {
       "title": "从二维材料数据库中系统筛选“可扭转”体系：moiré 材料分类与数据库｜Science 2026",
@@ -641,14 +641,14 @@
       "fav": 15,
       "cat": "其他/随笔",
       "series": null,
-      "fav_day": 0.33
+      "fav_day": 0.28
     },
     {
       "title": "对称性指导与 AI 加速：面向反铁磁自旋电子学的插层过渡金属二硫属化合物设计",
       "type": "文章",
       "date": "2026-09-13",
-      "like": 1,
-      "fav": 10,
+      "like": 2,
+      "fav": 11,
       "cat": "论文解读",
       "series": null,
       "fav_day": 0.14
@@ -658,7 +658,7 @@
       "type": "回答",
       "date": "2026-09-29",
       "like": 6,
-      "fav": 8,
+      "fav": 9,
       "cat": "概念科普",
       "series": "群论系列",
       "fav_day": 0.15
@@ -671,7 +671,7 @@
       "fav": 7,
       "cat": "其他/随笔",
       "series": "铁电系列",
-      "fav_day": 0.1
+      "fav_day": 0.09
     },
     {
       "title": "AI+材料？",
@@ -681,7 +681,17 @@
       "fav": 7,
       "cat": "论文解读",
       "series": null,
-      "fav_day": 0.1
+      "fav_day": 0.09
+    },
+    {
+      "title": "有没有一个系统化的材料性能的数据库？",
+      "type": "回答",
+      "date": "2026-11-16",
+      "like": 3,
+      "fav": 4,
+      "cat": "论文解读",
+      "series": null,
+      "fav_day": 0.31
     },
     {
       "title": "如何构建高质量材料数据库？",
@@ -691,7 +701,7 @@
       "fav": 4,
       "cat": "其他/随笔",
       "series": null,
-      "fav_day": 0.08
+      "fav_day": 0.07
     },
     {
       "title": "堆叠理论系列 02｜BSF 理论的完善：旋转构型与铁电切换",
@@ -704,16 +714,6 @@
       "fav_day": 0.06
     },
     {
-      "title": "有没有一个系统化的材料性能的数据库？",
-      "type": "回答",
-      "date": "2026-11-16",
-      "like": 3,
-      "fav": 3,
-      "cat": "论文解读",
-      "series": null,
-      "fav_day": 0.5
-    },
-    {
       "title": "堆叠理论系列 04｜滑移铁电中的非同步体光伏效应",
       "type": "文章",
       "date": "2026-09-22",
@@ -721,7 +721,7 @@
       "fav": 3,
       "cat": "其他/随笔",
       "series": "铁电系列",
-      "fav_day": 0.05
+      "fav_day": 0.04
     },
     {
       "title": "2022年了，魔角石墨烯还有前景吗？",
@@ -751,32 +751,32 @@
       "like_sum": 216,
       "like_mean": 72,
       "like_median": 40,
-      "fav_sum": 716,
-      "fav_mean": 238.7,
-      "fav_median": 155,
+      "fav_sum": 719,
+      "fav_mean": 239.7,
+      "fav_median": 157,
       "comment_sum": 24,
       "comment_mean": 8,
-      "fav_like_ratio": 3.31,
+      "fav_like_ratio": 3.33,
       "first": "2024-07",
       "last": "2026-08",
-      "days_since_last": 109,
+      "days_since_last": 116,
       "top": "有哪些好用的zotero插件?"
     },
     {
       "name": "群论系列",
       "n": 12,
-      "like_sum": 168,
-      "like_mean": 14,
+      "like_sum": 170,
+      "like_mean": 14.2,
       "like_median": 13.5,
-      "fav_sum": 333,
-      "fav_mean": 27.8,
-      "fav_median": 30.0,
-      "comment_sum": 2,
+      "fav_sum": 337,
+      "fav_mean": 28.1,
+      "fav_median": 31.0,
+      "comment_sum": 3,
       "comment_mean": 0.2,
       "fav_like_ratio": 1.98,
       "first": "2023-12",
       "last": "2026-09",
-      "days_since_last": 54,
+      "days_since_last": 61,
       "top": "能不能通俗地讲解一下晶体、点阵、点群、空间群之间的关系？它们的区别与联系？"
     },
     {
@@ -793,7 +793,7 @@
       "fav_like_ratio": 2.21,
       "first": "2023-12",
       "last": "2024-02",
-      "days_since_last": 999,
+      "days_since_last": 1006,
       "top": "计算工具 科研绘图之热图 heatmap：MatLab、Python、Excel 和 Orgin 绘制方法全总结及横向比较"
     },
     {
@@ -810,7 +810,7 @@
       "fav_like_ratio": 2.37,
       "first": "2023-11",
       "last": "2025-11",
-      "days_since_last": 367,
+      "days_since_last": 374,
       "top": "理论笔记 群论chapter 2: 群表示理论完整解题手稿"
     },
     {
@@ -827,24 +827,24 @@
       "fav_like_ratio": 2.04,
       "first": "2023-12",
       "last": "2026-09",
-      "days_since_last": 61,
+      "days_since_last": 68,
       "top": "铁电材料体光伏效应的shift current应该怎么理解？"
     },
     {
       "name": "文献精读系列",
       "n": 7,
-      "like_sum": 97,
-      "like_mean": 13.9,
+      "like_sum": 98,
+      "like_mean": 14,
       "like_median": 7,
       "fav_sum": 175,
       "fav_mean": 25,
       "fav_median": 12,
       "comment_sum": 17,
       "comment_mean": 2.4,
-      "fav_like_ratio": 1.8,
+      "fav_like_ratio": 1.79,
       "first": "2023-09",
       "last": "2026-07",
-      "days_since_last": 116,
+      "days_since_last": 123,
       "top": "文献精析|理论笔记 层群 the 80 Layer Groups：概念，特征及其与点群、平移群、空间群和平面群的关系"
     },
     {
@@ -861,7 +861,7 @@
       "fav_like_ratio": 3.34,
       "first": "2024-03",
       "last": "2025-03",
-      "days_since_last": 607,
+      "days_since_last": 614,
       "top": "计算工具 科研论文写作之 pix2tex：将数学公式图片转化为 LaTeX 代码"
     },
     {
@@ -878,7 +878,7 @@
       "fav_like_ratio": 2.59,
       "first": "2026-08",
       "last": "2026-08",
-      "days_since_last": 105,
+      "days_since_last": 112,
       "top": "什么是 skyrmion？"
     },
     {
@@ -895,7 +895,7 @@
       "fav_like_ratio": 1.88,
       "first": "2025-08",
       "last": "2025-08",
-      "days_since_last": 474,
+      "days_since_last": 481,
       "top": "如何理解Kagome格子中的flat band？"
     }
   ],
@@ -905,8 +905,8 @@
   },
   "longtail": {
     "old_count": 41,
-    "old_fav": 1611,
-    "old_fav_share": 48.1,
+    "old_fav": 1612,
+    "old_fav_share": 47.9,
     "top10_old": 5
   },
   "concentration": {
@@ -918,31 +918,31 @@
   },
   "rising": [
     {
-      "title": "二维及层状材料数据库总览（2026）",
-      "type": "文章",
-      "date": "2026-11-16",
-      "like": 6,
-      "fav": 15,
-      "fav_day": 2.5,
-      "age_days": 6
-    },
-    {
       "title": "给 Zotero 装上 DeepSeek-V4-Flash",
       "type": "文章",
       "date": "2026-08-05",
       "like": 40,
-      "fav": 155,
-      "fav_day": 1.42,
-      "age_days": 109
+      "fav": 157,
+      "fav_day": 1.35,
+      "age_days": 116
+    },
+    {
+      "title": "二维及层状材料数据库总览（2026）",
+      "type": "文章",
+      "date": "2026-11-16",
+      "like": 6,
+      "fav": 16,
+      "fav_day": 1.23,
+      "age_days": 13
     },
     {
       "title": "物理学里面的自旋轨道耦合应该怎样理解呢？",
       "type": "回答",
       "date": "2026-08-12",
       "like": 43,
-      "fav": 114,
-      "fav_day": 1.12,
-      "age_days": 102
+      "fav": 117,
+      "fav_day": 1.07,
+      "age_days": 109
     },
     {
       "title": "二维磁性材料有哪些可以研究的方向？",
@@ -950,35 +950,26 @@
       "date": "2026-08-20",
       "like": 31,
       "fav": 77,
-      "fav_day": 0.82,
-      "age_days": 94
-    },
-    {
-      "title": "物理生如何系统地学习必要的群论？",
-      "type": "回答",
-      "date": "2026-09-20",
-      "like": 20,
-      "fav": 41,
-      "fav_day": 0.65,
-      "age_days": 63
-    },
-    {
-      "title": "二维拓扑材料的系统分类：对称性，拓扑态，材料数据库｜Science 2026",
-      "type": "文章",
-      "date": "2026-10-01",
-      "like": 9,
-      "fav": 32,
-      "fav_day": 0.62,
-      "age_days": 52
+      "fav_day": 0.76,
+      "age_days": 101
     },
     {
       "title": "有哪些好用的zotero插件?",
       "type": "回答",
       "date": "2024-07-27",
       "like": 152,
-      "fav": 519,
+      "fav": 520,
       "fav_day": 0.61,
-      "age_days": 848
+      "age_days": 855
+    },
+    {
+      "title": "物理生如何系统地学习必要的群论？",
+      "type": "回答",
+      "date": "2026-09-20",
+      "like": 20,
+      "fav": 42,
+      "fav_day": 0.6,
+      "age_days": 70
     },
     {
       "title": "为什么人们如此关心激子（exciton）？",
@@ -986,33 +977,42 @@
       "date": "2026-08-01",
       "like": 35,
       "fav": 67,
-      "fav_day": 0.59,
-      "age_days": 113
+      "fav_day": 0.56,
+      "age_days": 120
+    },
+    {
+      "title": "二维拓扑材料的系统分类：对称性，拓扑态，材料数据库｜Science 2026",
+      "type": "文章",
+      "date": "2026-10-01",
+      "like": 9,
+      "fav": 32,
+      "fav_day": 0.54,
+      "age_days": 59
     }
   ],
   "weekday": [
     {
       "weekday": "周一",
       "n": 22,
-      "fav_mean": 24.14,
-      "like_mean": 12.95
+      "fav_mean": 24.27,
+      "like_mean": 13.05
     },
     {
       "weekday": "周二",
       "n": 18,
-      "fav_mean": 18.39,
-      "like_mean": 8.39
+      "fav_mean": 18.56,
+      "like_mean": 8.5
     },
     {
       "weekday": "周三",
       "n": 25,
-      "fav_mean": 27.0,
-      "like_mean": 10.36
+      "fav_mean": 27.28,
+      "like_mean": 10.44
     },
     {
       "weekday": "周四",
       "n": 15,
-      "fav_mean": 21.73,
+      "fav_mean": 21.67,
       "like_mean": 9.27
     },
     {
@@ -1024,50 +1024,50 @@
     {
       "weekday": "周六",
       "n": 19,
-      "fav_mean": 41.26,
+      "fav_mean": 41.32,
       "like_mean": 15.05
     },
     {
       "weekday": "周日",
       "n": 16,
-      "fav_mean": 22.25,
-      "like_mean": 9.75
+      "fav_mean": 22.38,
+      "like_mean": 9.81
     }
   ],
   "title_len": [
     {
       "bin": "≤14 字",
       "n": 21,
-      "like_sum": 184,
-      "like_mean": 8.8,
+      "like_sum": 187,
+      "like_mean": 8.9,
       "like_median": 7,
-      "fav_sum": 395,
-      "fav_mean": 18.8,
+      "fav_sum": 398,
+      "fav_mean": 19.0,
       "fav_median": 14,
       "comment_sum": 5,
       "comment_mean": 0.2,
-      "fav_like_ratio": 2.15
+      "fav_like_ratio": 2.13
     },
     {
       "bin": "15–24 字",
       "n": 43,
-      "like_sum": 572,
+      "like_sum": 574,
       "like_mean": 13.3,
       "like_median": 6,
-      "fav_sum": 1388,
-      "fav_mean": 32.3,
+      "fav_sum": 1398,
+      "fav_mean": 32.5,
       "fav_median": 12,
-      "comment_sum": 39,
+      "comment_sum": 40,
       "comment_mean": 0.9,
-      "fav_like_ratio": 2.43
+      "fav_like_ratio": 2.44
     },
     {
       "bin": "25–34 字",
       "n": 33,
-      "like_sum": 304,
+      "like_sum": 305,
       "like_mean": 9.2,
       "like_median": 5,
-      "fav_sum": 689,
+      "fav_sum": 691,
       "fav_mean": 20.9,
       "fav_median": 12,
       "comment_sum": 30,
@@ -1077,42 +1077,54 @@
     {
       "bin": "≥35 字",
       "n": 34,
-      "like_sum": 362,
-      "like_mean": 10.6,
+      "like_sum": 363,
+      "like_mean": 10.7,
       "like_median": 7.0,
       "fav_sum": 875,
       "fav_mean": 25.7,
       "fav_median": 13.5,
       "comment_sum": 38,
       "comment_mean": 1.1,
-      "fav_like_ratio": 2.42
+      "fav_like_ratio": 2.41
     }
   ],
   "snapshot_info": {
-    "snapshots": 16,
+    "snapshots": 17,
     "first": "2026-08-08",
-    "last": "2026-11-23",
+    "last": "2026-11-30",
     "delta_items": [
       {
-        "url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
-        "fav": 7,
-        "like": 1,
-        "comment": 0
-      },
-      {
         "url": "https://www.zhihu.com/answer/2070819854018417107",
-        "fav": 2,
-        "like": 4,
+        "fav": 3,
+        "like": 0,
         "comment": 0
       },
       {
-        "url": "https://zhuanlan.zhihu.com/p/2091191574411613301",
+        "url": "https://www.zhihu.com/answer/2083321902756582634",
+        "fav": 2,
+        "like": 2,
+        "comment": 0
+      },
+      {
+        "url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
+        "fav": 2,
+        "like": 0,
+        "comment": 0
+      },
+      {
+        "url": "https://www.zhihu.com/answer/2105776404671493854",
         "fav": 1,
         "like": 0,
         "comment": 0
       },
       {
-        "url": "https://zhuanlan.zhihu.com/p/2089110960640471157",
+        "url": "https://zhuanlan.zhihu.com/p/2105775408599786019",
+        "fav": 1,
+        "like": 0,
+        "comment": 0
+      },
+      {
+        "url": "https://www.zhihu.com/answer/2088358549558772569",
         "fav": 1,
         "like": 0,
         "comment": 0
@@ -1124,31 +1136,19 @@
         "comment": 0
       },
       {
-        "url": "https://www.zhihu.com/answer/2083321902756582634",
-        "fav": 1,
-        "like": 0,
-        "comment": 0
-      },
-      {
-        "url": "https://www.zhihu.com/answer/2073761747710883157",
+        "url": "https://zhuanlan.zhihu.com/p/2082578508681954113",
         "fav": 1,
         "like": 1,
         "comment": 0
       },
       {
-        "url": "https://www.zhihu.com/answer/2071582652184975249",
+        "url": "https://zhuanlan.zhihu.com/p/2073493242381857180",
         "fav": 1,
-        "like": 0,
+        "like": 2,
         "comment": 0
       },
       {
-        "url": "https://zhuanlan.zhihu.com/p/2069720698508010276",
-        "fav": 1,
-        "like": 0,
-        "comment": 0
-      },
-      {
-        "url": "https://www.zhihu.com/answer/2040770231963017741",
+        "url": "https://zhuanlan.zhihu.com/p/2043081520005505959",
         "fav": 1,
         "like": 0,
         "comment": 0
@@ -1159,13 +1159,13 @@
     "其他/随笔": {
       "answer": {
         "n": 10,
-        "fav_mean": 26.1,
-        "fav_sum": 261
+        "fav_mean": 26.4,
+        "fav_sum": 264
       },
       "article": {
         "n": 11,
-        "fav_mean": 10.3,
-        "fav_sum": 113
+        "fav_mean": 10.2,
+        "fav_sum": 112
       },
       "pin": {
         "n": 1,
@@ -1176,13 +1176,13 @@
     "工具教程": {
       "answer": {
         "n": 16,
-        "fav_mean": 46.4,
-        "fav_sum": 743
+        "fav_mean": 46.5,
+        "fav_sum": 744
       },
       "article": {
         "n": 21,
-        "fav_mean": 35.7,
-        "fav_sum": 749
+        "fav_mean": 35.8,
+        "fav_sum": 752
       },
       "pin": {
         "n": 4,
@@ -1193,13 +1193,13 @@
     "概念科普": {
       "answer": {
         "n": 25,
-        "fav_mean": 28.4,
-        "fav_sum": 710
+        "fav_mean": 28.6,
+        "fav_sum": 715
       },
       "article": {
         "n": 19,
         "fav_mean": 20.1,
-        "fav_sum": 381
+        "fav_sum": 382
       },
       "pin": {
         "n": 0,
@@ -1210,13 +1210,13 @@
     "论文解读": {
       "answer": {
         "n": 8,
-        "fav_mean": 20.1,
-        "fav_sum": 161
+        "fav_mean": 20.2,
+        "fav_sum": 162
       },
       "article": {
         "n": 13,
-        "fav_mean": 16.3,
-        "fav_sum": 212
+        "fav_mean": 16.5,
+        "fav_sum": 214
       },
       "pin": {
         "n": 3,
@@ -1238,8 +1238,8 @@
       "type": "回答",
       "date": "2024-07",
       "like": 152,
-      "fav": 519,
-      "age_days": 848,
+      "fav": 520,
+      "age_days": 855,
       "series": "Zotero 系列",
       "cat": "工具教程"
     },
@@ -1249,7 +1249,7 @@
       "date": "2023-12",
       "like": 61,
       "fav": 111,
-      "age_days": 1084,
+      "age_days": 1091,
       "series": "科研绘图系列",
       "cat": "工具教程"
     },
@@ -1259,7 +1259,7 @@
       "date": "2024-01",
       "like": 37,
       "fav": 94,
-      "age_days": 1036,
+      "age_days": 1043,
       "series": "文献精读系列",
       "cat": "概念科普"
     },
@@ -1269,7 +1269,7 @@
       "date": "2024-03",
       "like": 23,
       "fav": 87,
-      "age_days": 996,
+      "age_days": 1003,
       "series": "论文写作系列",
       "cat": "工具教程"
     },
@@ -1279,7 +1279,7 @@
       "date": "2023-12",
       "like": 19,
       "fav": 68,
-      "age_days": 1084,
+      "age_days": 1091,
       "series": "科研绘图系列",
       "cat": "工具教程"
     },
@@ -1289,7 +1289,7 @@
       "date": "2025-08",
       "like": 34,
       "fav": 62,
-      "age_days": 475,
+      "age_days": 482,
       "series": "Kagome 系列",
       "cat": "概念科普"
     },
@@ -1299,7 +1299,7 @@
       "date": "2024-02",
       "like": 36,
       "fav": 62,
-      "age_days": 1022,
+      "age_days": 1029,
       "series": "群论系列",
       "cat": "概念科普"
     },
@@ -1309,7 +1309,7 @@
       "date": "2024-02",
       "like": 28,
       "fav": 54,
-      "age_days": 999,
+      "age_days": 1006,
       "series": "科研绘图系列",
       "cat": "工具教程"
     },
@@ -1319,7 +1319,7 @@
       "date": "2023-12",
       "like": 28,
       "fav": 54,
-      "age_days": 1082,
+      "age_days": 1089,
       "series": "铁电系列",
       "cat": "概念科普"
     },
@@ -1329,7 +1329,7 @@
       "date": "2024-01",
       "like": 21,
       "fav": 52,
-      "age_days": 1047,
+      "age_days": 1054,
       "series": "科研绘图系列",
       "cat": "工具教程"
     },
@@ -1337,9 +1337,9 @@
       "title": "二维材料的应用前景？",
       "type": "回答",
       "date": "2025-08",
-      "like": 31,
-      "fav": 46,
-      "age_days": 461,
+      "like": 32,
+      "fav": 47,
+      "age_days": 468,
       "series": null,
       "cat": "其他/随笔"
     },
@@ -1349,7 +1349,7 @@
       "date": "2024-01",
       "like": 12,
       "fav": 45,
-      "age_days": 1036,
+      "age_days": 1043,
       "series": "群论系列",
       "cat": "概念科普"
     },
@@ -1359,7 +1359,7 @@
       "date": "2023-09",
       "like": 23,
       "fav": 44,
-      "age_days": 1154,
+      "age_days": 1161,
       "series": null,
       "cat": "工具教程"
     },
@@ -1369,7 +1369,7 @@
       "date": "2024-02",
       "like": 14,
       "fav": 43,
-      "age_days": 999,
+      "age_days": 1006,
       "series": null,
       "cat": "工具教程"
     },
@@ -1379,7 +1379,7 @@
       "date": "2024-07",
       "like": 24,
       "fav": 42,
-      "age_days": 848,
+      "age_days": 855,
       "series": "Zotero 系列",
       "cat": "工具教程"
     },
@@ -1389,7 +1389,7 @@
       "date": "2025-08",
       "like": 18,
       "fav": 41,
-      "age_days": 464,
+      "age_days": 471,
       "series": "理论笔记系列",
       "cat": "概念科普"
     },
@@ -1399,7 +1399,7 @@
       "date": "2025-08",
       "like": 15,
       "fav": 40,
-      "age_days": 473,
+      "age_days": 480,
       "series": "群论系列",
       "cat": "概念科普"
     },
@@ -1407,9 +1407,9 @@
       "title": "文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y",
       "type": "文章",
       "date": "2023-09",
-      "like": 31,
+      "like": 32,
       "fav": 37,
-      "age_days": 1161,
+      "age_days": 1168,
       "series": "文献精读系列",
       "cat": "论文解读"
     },
@@ -1419,7 +1419,7 @@
       "date": "2024-12",
       "like": 10,
       "fav": 32,
-      "age_days": 705,
+      "age_days": 712,
       "series": "理论笔记系列",
       "cat": "概念科普"
     },
@@ -1429,7 +1429,7 @@
       "date": "2025-11",
       "like": 12,
       "fav": 30,
-      "age_days": 367,
+      "age_days": 374,
       "series": null,
       "cat": "概念科普"
     },
@@ -1439,7 +1439,7 @@
       "date": "2024-12",
       "like": 9,
       "fav": 30,
-      "age_days": 705,
+      "age_days": 712,
       "series": null,
       "cat": "工具教程"
     }
@@ -1448,23 +1448,23 @@
     "head": {
       "n": 10,
       "label": "头部（Top 10）",
-      "fav_sum": 1354,
-      "fav_mean": 135.4,
+      "fav_sum": 1360,
+      "fav_mean": 136.0,
       "like_mean": 47.5
     },
     "mid": {
       "n": 20,
       "label": "腰部（11–30 名）",
-      "fav_sum": 902,
-      "fav_mean": 45.1,
-      "like_mean": 20.9
+      "fav_sum": 907,
+      "fav_mean": 45.4,
+      "like_mean": 21.1
     },
     "tail": {
       "n": 101,
       "label": "长尾（31 名及以后）",
-      "fav_sum": 1091,
+      "fav_sum": 1095,
       "fav_mean": 10.8,
-      "like_mean": 5.2
+      "like_mean": 5.3
     }
   },
   "mid_list": [
@@ -1497,7 +1497,7 @@
       "type": "文章",
       "date": "2026-05",
       "like": 16,
-      "fav": 52,
+      "fav": 53,
       "series": null
     },
     {
@@ -1528,8 +1528,8 @@
       "title": "二维材料的应用前景？",
       "type": "回答",
       "date": "2025-08",
-      "like": 31,
-      "fav": 46,
+      "like": 32,
+      "fav": 47,
       "series": null
     },
     {
@@ -1551,8 +1551,8 @@
   ],
   "sensitivity": {
     "without_top1_n": 130,
-    "fav_mean_without_top1": 21.75,
-    "like_mean_without_top1": 9.77,
+    "fav_mean_without_top1": 21.86,
+    "like_mean_without_top1": 9.82,
     "top1_share_removed": 15.5
   },
   "comments_top": [
@@ -1561,7 +1561,7 @@
       "type": "回答",
       "date": "2024-07",
       "like": 152,
-      "fav": 519,
+      "fav": 520,
       "comment": 15
     },
     {
@@ -1639,10 +1639,10 @@
   ],
   "comment_ratio": {
     "comment_per_like": 0.079,
-    "comment_per_fav": 0.033,
+    "comment_per_fav": 0.034,
     "by_type": {
-      "answer": 0.051,
-      "article": 0.103,
+      "answer": 0.052,
+      "article": 0.102,
       "pin": 0.281
     }
   },
@@ -1653,12 +1653,12 @@
       "like_sum": 639,
       "like_mean": 13.9,
       "like_median": 6.5,
-      "fav_sum": 1676,
-      "fav_mean": 36.4,
+      "fav_sum": 1681,
+      "fav_mean": 36.5,
       "fav_median": 16.0,
-      "comment_sum": 39,
-      "comment_mean": 0.8,
-      "fav_like_ratio": 2.62,
+      "comment_sum": 40,
+      "comment_mean": 0.9,
+      "fav_like_ratio": 2.63,
       "top_examples": [
         "有哪些好用的zotero插件?",
         "物理学里面的自旋轨道耦合应该怎样理解呢？"
@@ -1670,12 +1670,12 @@
       "like_sum": 82,
       "like_mean": 11.7,
       "like_median": 1,
-      "fav_sum": 243,
-      "fav_mean": 34.7,
+      "fav_sum": 246,
+      "fav_mean": 35.1,
       "fav_median": 2,
       "comment_sum": 5,
       "comment_mean": 0.7,
-      "fav_like_ratio": 2.96,
+      "fav_like_ratio": 3.0,
       "top_examples": [
         "给 Zotero 装上 DeepSeek-V4-Flash",
         "WannSymm 安装与使用教程"
@@ -1684,8 +1684,8 @@
     {
       "pattern": "系列前缀式",
       "n": 28,
-      "like_sum": 384,
-      "like_mean": 13.7,
+      "like_sum": 385,
+      "like_mean": 13.8,
       "like_median": 9.0,
       "fav_sum": 799,
       "fav_mean": 28.5,
@@ -1701,11 +1701,11 @@
     {
       "pattern": "陈述式",
       "n": 34,
-      "like_sum": 237,
-      "like_mean": 7.0,
+      "like_sum": 240,
+      "like_mean": 7.1,
       "like_median": 3.5,
-      "fav_sum": 443,
-      "fav_mean": 13.0,
+      "fav_sum": 448,
+      "fav_mean": 13.2,
       "fav_median": 8.0,
       "comment_sum": 12,
       "comment_mean": 0.4,
@@ -1718,15 +1718,15 @@
     {
       "pattern": "主副标题式",
       "n": 16,
-      "like_sum": 80,
-      "like_mean": 5,
-      "like_median": 3.0,
-      "fav_sum": 186,
-      "fav_mean": 11.6,
-      "fav_median": 8.5,
+      "like_sum": 83,
+      "like_mean": 5.2,
+      "like_median": 3.5,
+      "fav_sum": 188,
+      "fav_mean": 11.8,
+      "fav_median": 9.0,
       "comment_sum": 12,
       "comment_mean": 0.8,
-      "fav_like_ratio": 2.33,
+      "fav_like_ratio": 2.27,
       "top_examples": [
         "磁性 Skyrmion 家族综述：从 Néel、Bloch 到 Meron、Hopfion",
         "二维拓扑材料的系统分类：对称性，拓扑态，材料数据库｜Science 2026"
