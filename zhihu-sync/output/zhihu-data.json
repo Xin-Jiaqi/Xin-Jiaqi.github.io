@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-11-05T01:57:06.289276+00:00",
+  "generated_at": "2026-12-01T02:42:59.359674+00:00",
   "source": "zhihu-cli me contents",
-  "total": 129,
+  "total": 131,
   "summary": {
-    "total": 129,
+    "total": 131,
     "by_type": {
-      "answer": 58,
-      "article": 63,
+      "answer": 59,
+      "article": 64,
       "pin": 8
     },
-    "likes": 1394,
-    "favorites": 3275,
-    "comments": 111
+    "likes": 1430,
+    "favorites": 3364,
+    "comments": 113
   },
   "categories": [
     {
@@ -90,10 +90,42 @@
       "id": "other",
       "label": "其他",
       "label_en": "Others",
-      "count": 9
+      "count": 11
     }
   ],
   "items": [
+    {
+      "title": "有没有一个系统化的材料性能的数据库？",
+      "url": "https://www.zhihu.com/answer/2105776404671493854",
+      "content_type": "answer",
+      "created_at": 1794836218,
+      "created_date": "2026-11-16",
+      "likes": 3,
+      "favorites": 4,
+      "comments": 0,
+      "category": {
+        "id": "other",
+        "label": "其他",
+        "label_en": "Others"
+      },
+      "summary": "我按研究问题整理了相关二维材料数据库与专题数据集，列出各自的用途、网址、下载方式和代表论文。 目录单层材料：C2DB、MC2D、2DMatPedia、JARVIS-DFT、V2DB双层与异质结：BiDB、HetDB、Tony Low 组异质结库、JARVIS-Hetero扭转与莫尔体系：理论可扭转材料数据库、SAMBA插层材料：层状插层化合物库、C2DB 自插层子集拓扑与磁性：2D-TQCDB、M"
+    },
+    {
+      "title": "二维及层状材料数据库总览（2026）",
+      "url": "https://zhuanlan.zhihu.com/p/2105775408599786019",
+      "content_type": "article",
+      "created_at": 1794836217,
+      "created_date": "2026-11-16",
+      "likes": 6,
+      "favorites": 16,
+      "comments": 0,
+      "category": {
+        "id": "other",
+        "label": "其他",
+        "label_en": "Others"
+      },
+      "summary": "我按研究问题整理了相关二维材料数据库与专题数据集，列出各自的用途、网址、下载方式和代表论文。 目录单层材料：C2DB、MC2D、2DMatPedia、JARVIS-DFT、V2DB双层与异质结：BiDB、HetDB、Tony Low 组异质结库、JARVIS-Hetero扭转与莫尔体系：理论可扭转材料数据库、SAMBA插层材料：层状插层化合物库、C2DB 自插层子集拓扑与磁性：2D-TQCDB、M"
+    },
     {
       "title": "2022年了，魔角石墨烯还有前景吗？",
       "url": "https://www.zhihu.com/answer/2091192267449055022",
@@ -117,7 +149,7 @@
       "created_at": 1791359088,
       "created_date": "2026-10-07",
       "likes": 7,
-      "favorites": 14,
+      "favorites": 15,
       "comments": 0,
       "category": {
         "id": "twod",
@@ -149,7 +181,7 @@
       "created_at": 1790862933,
       "created_date": "2026-10-01",
       "likes": 9,
-      "favorites": 31,
+      "favorites": 32,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -165,7 +197,7 @@
       "created_at": 1790683478,
       "created_date": "2026-09-29",
       "likes": 6,
-      "favorites": 8,
+      "favorites": 9,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -181,7 +213,7 @@
       "created_at": 1790683477,
       "created_date": "2026-09-29",
       "likes": 3,
-      "favorites": 31,
+      "favorites": 32,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -196,8 +228,8 @@
       "content_type": "answer",
       "created_at": 1790086985,
       "created_date": "2026-09-22",
-      "likes": 20,
-      "favorites": 24,
+      "likes": 23,
+      "favorites": 25,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -229,7 +261,7 @@
       "created_at": 1789892379,
       "created_date": "2026-09-20",
       "likes": 20,
-      "favorites": 40,
+      "favorites": 42,
       "comments": 1,
       "category": {
         "id": "symmetry",
@@ -260,8 +292,8 @@
       "content_type": "answer",
       "created_at": 1789727541,
       "created_date": "2026-09-18",
-      "likes": 15,
-      "favorites": 35,
+      "likes": 16,
+      "favorites": 38,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -292,8 +324,8 @@
       "content_type": "answer",
       "created_at": 1789482647,
       "created_date": "2026-09-15",
-      "likes": 26,
-      "favorites": 33,
+      "likes": 28,
+      "favorites": 37,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -325,7 +357,7 @@
       "created_at": 1789305476,
       "created_date": "2026-09-13",
       "likes": 1,
-      "favorites": 5,
+      "favorites": 7,
       "comments": 0,
       "category": {
         "id": "other",
@@ -340,8 +372,8 @@
       "content_type": "article",
       "created_at": 1789305475,
       "created_date": "2026-09-13",
-      "likes": 1,
-      "favorites": 10,
+      "likes": 2,
+      "favorites": 11,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -356,8 +388,8 @@
       "content_type": "answer",
       "created_at": 1787203329,
       "created_date": "2026-08-20",
-      "likes": 30,
-      "favorites": 75,
+      "likes": 31,
+      "favorites": 77,
       "comments": 5,
       "category": {
         "id": "other",
@@ -373,7 +405,7 @@
       "created_at": 1787203328,
       "created_date": "2026-08-20",
       "likes": 1,
-      "favorites": 7,
+      "favorites": 6,
       "comments": 0,
       "category": {
         "id": "ferroelectrics",
@@ -404,8 +436,8 @@
       "content_type": "article",
       "created_at": 1787139458,
       "created_date": "2026-08-19",
-      "likes": 3,
-      "favorites": 12,
+      "likes": 6,
+      "favorites": 13,
       "comments": 0,
       "category": {
         "id": "ferroelectrics",
@@ -501,7 +533,7 @@
       "created_at": 1786683792,
       "created_date": "2026-08-14",
       "likes": 11,
-      "favorites": 43,
+      "favorites": 47,
       "comments": 1,
       "category": {
         "id": "tools",
@@ -517,7 +549,7 @@
       "created_at": 1786683791,
       "created_date": "2026-08-14",
       "likes": 1,
-      "favorites": 7,
+      "favorites": 8,
       "comments": 0,
       "category": {
         "id": "tools",
@@ -564,8 +596,8 @@
       "content_type": "answer",
       "created_at": 1786501927,
       "created_date": "2026-08-12",
-      "likes": 38,
-      "favorites": 103,
+      "likes": 43,
+      "favorites": 117,
       "comments": 0,
       "category": {
         "id": "condensed",
@@ -645,7 +677,7 @@
       "created_at": 1786328866,
       "created_date": "2026-08-10",
       "likes": 2,
-      "favorites": 5,
+      "favorites": 7,
       "comments": 1,
       "category": {
         "id": "opensource",
@@ -692,8 +724,8 @@
       "content_type": "article",
       "created_at": 1786233674,
       "created_date": "2026-08-09",
-      "likes": 11,
-      "favorites": 19,
+      "likes": 12,
+      "favorites": 20,
       "comments": 1,
       "category": {
         "id": "skyrmions",
@@ -757,7 +789,7 @@
       "created_at": 1786074679,
       "created_date": "2026-08-07",
       "likes": 12,
-      "favorites": 35,
+      "favorites": 36,
       "comments": 0,
       "category": {
         "id": "skyrmions",
@@ -837,7 +869,7 @@
       "created_at": 1785916519,
       "created_date": "2026-08-05",
       "likes": 11,
-      "favorites": 35,
+      "favorites": 34,
       "comments": 0,
       "category": {
         "id": "ai",
@@ -852,8 +884,8 @@
       "content_type": "article",
       "created_at": 1785916518,
       "created_date": "2026-08-05",
-      "likes": 36,
-      "favorites": 142,
+      "likes": 40,
+      "favorites": 157,
       "comments": 3,
       "category": {
         "id": "tools",
@@ -980,8 +1012,8 @@
       "content_type": "answer",
       "created_at": 1781769487,
       "created_date": "2026-06-18",
-      "likes": 9,
-      "favorites": 12,
+      "likes": 10,
+      "favorites": 13,
       "comments": 0,
       "category": {
         "id": "tools",
@@ -1013,8 +1045,8 @@
       "created_at": 1779890721,
       "created_date": "2026-05-27",
       "likes": 16,
-      "favorites": 50,
-      "comments": 1,
+      "favorites": 53,
+      "comments": 2,
       "category": {
         "id": "computational",
         "label": "计算方法与软件",
@@ -1060,7 +1092,7 @@
       "content_type": "answer",
       "created_at": 1779514279,
       "created_date": "2026-05-23",
-      "likes": 9,
+      "likes": 10,
       "favorites": 11,
       "comments": 3,
       "category": {
@@ -1093,7 +1125,7 @@
       "created_at": 1779337538,
       "created_date": "2026-05-21",
       "likes": 5,
-      "favorites": 8,
+      "favorites": 9,
       "comments": 0,
       "category": {
         "id": "ferroelectrics",
@@ -1173,7 +1205,7 @@
       "created_at": 1763646983,
       "created_date": "2025-11-20",
       "likes": 11,
-      "favorites": 20,
+      "favorites": 21,
       "comments": 0,
       "category": {
         "id": "ferroelectrics",
@@ -1188,8 +1220,8 @@
       "content_type": "answer",
       "created_at": 1755528037,
       "created_date": "2025-08-18",
-      "likes": 31,
-      "favorites": 45,
+      "likes": 32,
+      "favorites": 47,
       "comments": 1,
       "category": {
         "id": "twod",
@@ -1253,7 +1285,7 @@
       "created_at": 1755331135,
       "created_date": "2025-08-16",
       "likes": 11,
-      "favorites": 17,
+      "favorites": 18,
       "comments": 1,
       "category": {
         "id": "symmetry",
@@ -1300,7 +1332,7 @@
       "content_type": "answer",
       "created_at": 1754896347,
       "created_date": "2025-08-11",
-      "likes": 6,
+      "likes": 7,
       "favorites": 12,
       "comments": 0,
       "category": {
@@ -1350,7 +1382,7 @@
       "created_date": "2025-08-06",
       "likes": 15,
       "favorites": 40,
-      "comments": 0,
+      "comments": 1,
       "category": {
         "id": "symmetry",
         "label": "群论与对称性",
@@ -1589,7 +1621,7 @@
       "created_at": 1734341535,
       "created_date": "2024-12-16",
       "likes": 7,
-      "favorites": 19,
+      "favorites": 18,
       "comments": 0,
       "category": {
         "id": "tools",
@@ -1749,7 +1781,7 @@
       "created_at": 1722067165,
       "created_date": "2024-07-27",
       "likes": 152,
-      "favorites": 519,
+      "favorites": 520,
       "comments": 15,
       "category": {
         "id": "tools",
@@ -1893,7 +1925,7 @@
       "created_at": 1707633488,
       "created_date": "2024-02-11",
       "likes": 7,
-      "favorites": 11,
+      "favorites": 12,
       "comments": 0,
       "category": {
         "id": "twod",
@@ -1956,8 +1988,8 @@
       "content_type": "article",
       "created_at": 1705834127,
       "created_date": "2024-01-21",
-      "likes": 36,
-      "favorites": 94,
+      "likes": 37,
+      "favorites": 95,
       "comments": 10,
       "category": {
         "id": "symmetry",
@@ -2117,7 +2149,7 @@
       "created_at": 1700708881,
       "created_date": "2023-11-23",
       "likes": 6,
-      "favorites": 27,
+      "favorites": 28,
       "comments": 1,
       "category": {
         "id": "theory",
@@ -2133,7 +2165,7 @@
       "created_at": 1695606236,
       "created_date": "2023-09-25",
       "likes": 23,
-      "favorites": 43,
+      "favorites": 44,
       "comments": 3,
       "category": {
         "id": "computational",
@@ -2148,7 +2180,7 @@
       "content_type": "article",
       "created_at": 1695027948,
       "created_date": "2023-09-18",
-      "likes": 31,
+      "likes": 32,
       "favorites": 37,
       "comments": 3,
       "category": {
