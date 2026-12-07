@@ -5,7 +5,7 @@
     "CreatedAt": 1794836218,
     "LikeCount": 3,
     "CommentCount": 0,
-    "FavoriteCount": 4,
+    "FavoriteCount": 6,
     "Title": "有没有一个系统化的材料性能的数据库？",
     "Summary": "我按研究问题整理了相关二维材料数据库与专题数据集，列出各自的用途、网址、下载方式和代表论文。 目录单层材料：C2DB、MC2D、2DMatPedia、JARVIS-DFT、V2DB双层与异质结：BiDB、HetDB、Tony Low 组异质结库、JARVIS-Hetero扭转与莫尔体系：理论可扭转材料数据库、SAMBA插层材料：层状插层化合物库、C2DB 自插层子集拓扑与磁性：2D-TQCDB、Materials Cloud 二维拓扑绝缘体库、Altermagnets Database缺陷、合金与表面修饰：QPOD…"
   },
@@ -15,7 +15,7 @@
     "CreatedAt": 1794836217,
     "LikeCount": 6,
     "CommentCount": 0,
-    "FavoriteCount": 16,
+    "FavoriteCount": 17,
     "Title": "二维及层状材料数据库总览（2026）",
     "Summary": "我按研究问题整理了相关二维材料数据库与专题数据集，列出各自的用途、网址、下载方式和代表论文。 目录单层材料：C2DB、MC2D、2DMatPedia、JARVIS-DFT、V2DB双层与异质结：BiDB、HetDB、Tony Low 组异质结库、JARVIS-Hetero扭转与莫尔体系：理论可扭转材料数据库、SAMBA插层材料：层状插层化合物库、C2DB 自插层子集拓扑与磁性：2D-TQCDB、Materials Cloud 二维拓扑绝缘体库、Altermagnets Database缺陷、合金与表面修饰：QPOD…"
   },
@@ -143,7 +143,7 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2083321902756582634",
     "CreatedAt": 1789482647,
-    "LikeCount": 28,
+    "LikeCount": 30,
     "CommentCount": 0,
     "FavoriteCount": 37,
     "Title": "群论在你的学科有什么应用？",
@@ -213,7 +213,7 @@
     "ContentType": "article",
     "Url": "https://zhuanlan.zhihu.com/p/2073493242381857180",
     "CreatedAt": 1787139458,
-    "LikeCount": 5,
+    "LikeCount": 6,
     "CommentCount": 0,
     "FavoriteCount": 13,
     "Title": "四类体光伏效应的物理图像：从光偏振到量子几何",
@@ -313,9 +313,9 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2070819854018417107",
     "CreatedAt": 1786501927,
-    "LikeCount": 43,
+    "LikeCount": 48,
     "CommentCount": 0,
-    "FavoriteCount": 117,
+    "FavoriteCount": 122,
     "Title": "物理学里面的自旋轨道耦合应该怎样理解呢？",
     "Summary": "交错磁性（altermagnetism）这几年迅速成为凝聚态物理中的热门概念。它最吸引人的地方，是把两个过去常常绑定在一起的印象拆开了：一方面，体系像反铁磁体一样具有完全补偿的磁矩，净磁化可以为零；另一方面，它又能像铁磁体一样，在动量空间出现很强的自旋劈裂、产生自旋极化输运，并在合适的磁对称性下支持 anomalous Hall 等时间反演奇响应。 2022 年，Šmejkal、Sinova 和 Jungwirth 在 Physical Review X 发表 Perspectiv…"
   },
@@ -495,7 +495,7 @@
     "CreatedAt": 1785916518,
     "LikeCount": 40,
     "CommentCount": 3,
-    "FavoriteCount": 157,
+    "FavoriteCount": 158,
     "Title": "给 Zotero 装上 DeepSeek-V4-Flash",
     "Summary": "个人的 Zotero + DeepSeek-V4-Flash 配置过程记录及总结,全程只需 10 分钟。三个组件,各司其职 组件 作用 成本 Zotero 文献管理,PDF 阅读器 免费开源 DeepSeek API 大模型大脑,负责理解、总结 按量计费,极便宜 llm-for-zotero 插件 桥梁,让 AI 长在 Zotero 里 免费开源 为什么选 DeepSeek 而不是 ChatGPT? 便宜: -V4-Flash 读一篇论文的成本大约几分钱,充 10 块钱能用很久;中文好:生成的摘要、笔记是地道的中文,对中文研究者极度…"
   },
@@ -745,7 +745,7 @@
     "CreatedAt": 1755331135,
     "LikeCount": 11,
     "CommentCount": 1,
-    "FavoriteCount": 17,
+    "FavoriteCount": 18,
     "Title": "理论笔记 群论chapter 2. 群的表示理论：概念总结",
     "Summary": "这篇文章整理自我学习马中骐老师的《物理学中的群论（第二版）》与李新征老师《群论一讲义》时的笔记，重点围绕 群论第二章的六个基础模块，旨在便于学习和快速查阅：线性代数与群表示的基本概念：从向量空间、线性变换到群表示的定义与性质。等价表示、不可约表示与幺正表示：群表示如何分解为最基本的不可约单元。群代数与正则表示：抽象群与线性空间结合的自然结构。有限群表示理论：舒尔引理一 / 二，不等价不可约表示的正交…"
   },
@@ -1014,7 +1014,7 @@
     "Url": "https://www.zhihu.com/pin/1805355769014673409",
     "CreatedAt": 1723210357,
     "LikeCount": 21,
-    "CommentCount": 6,
+    "CommentCount": 0,
     "FavoriteCount": 6,
     "Title": "iPhone在MacBook上镜像",
     "Summary": "iOS和macOS都升级到18 beta版本后，手机的内容（以及通知）可以在电脑上显示，并由电脑键鼠操控。试了一下，初步感受是：设计一体化，看着很舒服；但不太好用，体现在： 1. 比较吃网络质量，下午在办公室用校园网试了试，体验差（diss办公室的网络质量）。 2. 如果你的MacBook分辨率高，那iPhone镜像会显得很小，比手机上看到的要小；同时（暂时）无法调节窗口大小。 3. 无法始终置顶，或是整合到某个触控板手势里。 4. 无法从Ma…"
@@ -1024,7 +1024,7 @@
     "Url": "https://www.zhihu.com/pin/1801930083235147777",
     "CreatedAt": 1722393610,
     "LikeCount": 4,
-    "CommentCount": 2,
+    "CommentCount": 0,
     "FavoriteCount": 2,
     "Title": "Microsoft Edge: drop",
     "Summary": "吐槽一下微软的细节。想在macbook和windows上互传文件，打开微软 edge 浏览器里的“drop”功能，发现同一个页面竟然能既出现英文原文\"drop\"，又出现中文翻译\"拖放\"，还能出现机器翻译\"掉落\"。 印象中edge有drop功能很久了，打开的页面还能这么散装，怎么搞的。 #Microsoft Edge 浏览器 [图片]"
@@ -1054,7 +1054,7 @@
     "Url": "https://www.zhihu.com/answer/3575313981",
     "CreatedAt": 1722067165,
     "LikeCount": 152,
-    "CommentCount": 15,
+    "CommentCount": 0,
     "FavoriteCount": 520,
     "Title": "有哪些好用的zotero插件?",
     "Summary": "[图片] 前言：一直以来，我不论是管理文献抑或是做笔记，都是用 Notion，因为自定义程度高。但是在前几天，好兄弟跟我安利说，zotero 的内置了 GPT，读文章可以试试，直接输入pdf随便问。因此空闲时间我就在网上找了找资料，边配置边记录了过程以及踩的坑。 网站资源：Awesome GPT for Zotero 的项目主页：https://github.com/MuiseDestiny/zotero-gpt Zotero 中文社区关于 Awesome GPT 的介绍：Zotero 中文社区 视频配置教程：https://b23.tv/ycA0RdJ （我是跟着这…"
@@ -1064,7 +1064,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/711243587",
     "CreatedAt": 1722067014,
     "LikeCount": 24,
-    "CommentCount": 6,
+    "CommentCount": 0,
     "FavoriteCount": 42,
     "Title": "计算工具 论文阅读 Zotero & GPT：配置、资源分享及避坑心得",
     "Summary": "前言：一直以来，我不论是管理文献抑或是做笔记，都是用 Notion，因为自定义程度高。但是在前几天，好兄弟跟我安利说，zotero 的内置了 GPT，读文章可以试试，直接输入pdf随便问。因此空闲时间我就在网上找了找资料，边配置边记录了过程以及踩的坑。 网站资源：Awesome GPT for Zotero 的项目主页：https://github.com/MuiseDestiny/zotero-gpt Zotero 中文社区关于 Awesome GPT 的介绍：Zotero 中文社区 视频配置教程：https://b23.tv/ycA0RdJ （我是跟着这…"
@@ -1084,7 +1084,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/684716524",
     "CreatedAt": 1709297583,
     "LikeCount": 23,
-    "CommentCount": 3,
+    "CommentCount": 0,
     "FavoriteCount": 87,
     "Title": "计算工具 科研论文写作之 pix2tex：将数学公式图片转化为 LaTeX 代码",
     "Summary": "当我打算将本周阅读的文献整理到 PPT 用作组会汇报时，面对其中海量的公式却犯了难：截图终究没法使我心里舒坦，但一个一个敲到 PPT 上又耗时过多。但是 pix2tex 这个项目出现解决了我的烦恼，这是一个可以将数学公式图片以相当高的精度转换为相应 LaTeX 代码的 python 项目；其工作流程如下： [图片] 感谢 @HelloGitHub 在23年年度热门开源项目（来了！HelloGitHub 年度热门开源项目 - 知乎 (zhihu.com) ）里对 pix2tex 的分享让我得以发…"
@@ -1104,7 +1104,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/683973403",
     "CreatedAt": 1709036479,
     "LikeCount": 28,
-    "CommentCount": 3,
+    "CommentCount": 0,
     "FavoriteCount": 54,
     "Title": "计算工具 科研绘图之 MatLab .fig 文件的存储、处理及利用",
     "Summary": "当我写好了一个 MatLab code 并进行了数小时的计算后，发现程序给出的曲线相当符合物理直觉。但我还没来得及高兴就突然意识到： 程序给出的这个曲线图没加横纵坐标，线形和颜色也不好看，没有办法直接放在论文里。 如果计算是在本地的计算机进行的，就还有挽救的余地，我可以从 MatLab 工作区拿出数据重新绘制；但如果计算不是在本地，而用的是超算服务器没办法提取工作区变量呢？没关系，只要图片存了下来（.fig 文件），问题就…"
@@ -1134,7 +1134,7 @@
     "Url": "https://www.zhihu.com/answer/3393364801",
     "CreatedAt": 1707633628,
     "LikeCount": 4,
-    "CommentCount": 1,
+    "CommentCount": 0,
     "FavoriteCount": 8,
     "Title": "想学习一下铁电、铁磁、超导方面的内容，求推荐？",
     "Summary": "Introduction & Abstract：这篇 nature communications 发表于 2024 年 1 月31日，题目为\" High-throughput computational stacking reveals emergent properties in natural van der Waals bilayers\"。作者用密度泛函理论（DFT）的 workflow，将计算二维材料数据库 C2DB 中 1052 个不同的单层材料以不同的方式堆叠出 8451 种双层同质结（homobilayers）；他们借助实验上已有的 247 种范德华结构数据验证了这一 workflow 的可靠…"
@@ -1184,8 +1184,8 @@
     "Url": "https://zhuanlan.zhihu.com/p/678923831",
     "CreatedAt": 1705834127,
     "LikeCount": 37,
-    "CommentCount": 10,
-    "FavoriteCount": 94,
+    "CommentCount": 0,
+    "FavoriteCount": 95,
     "Title": "文献精析|理论笔记 层群 the 80 Layer Groups：概念，特征及其与点群、平移群、空间群和平面群的关系",
     "Summary": "前言层群（layer groups）是 在三维空间上具有二维平移晶格的群，在描述二维材料（包括 layered 和 multilayerd materials）的对称性时必不可少。 本文内容主要是我学习 Daniel B. Litvin 与 Thomas R. Wike 的文章“Character Tables and Compatibility Relations of The Eighty Layer Groups and Seventeen Plane Groups”的过程中做的笔记，您有兴趣的话，可以在这里找到原文来学习：Character Tables and Compatibility Rela…"
   },
@@ -1244,7 +1244,7 @@
     "Url": "https://www.zhihu.com/answer/3315158231",
     "CreatedAt": 1701831080,
     "LikeCount": 28,
-    "CommentCount": 10,
+    "CommentCount": 0,
     "FavoriteCount": 54,
     "Title": "铁电材料体光伏效应的shift current应该怎么理解？",
     "Summary": "2023年7月，Phys. Rev. Materials 在线发表了北京交通大学郭亚光副教授课题组的研究论文：《Screening two-dimensional pyroelectric materials based on pentagonal chains with large shift current》。 摘要：本文作者在二维材料数据库 C2DB 中，采用高通量搜索算法，筛选出了一系列含五边形链的二维热释电材料，重点从位移电流理论（shift current）出发，研究了这类材料的体光伏效应（Bulk Photovoltaic Effect）、稳定性以…"
@@ -1264,7 +1264,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/670058757",
     "CreatedAt": 1701658589,
     "LikeCount": 61,
-    "CommentCount": 6,
+    "CommentCount": 0,
     "FavoriteCount": 111,
     "Title": "计算工具 科研绘图之热图 heatmap：MatLab、Python、Excel 和 Orgin 绘制方法全总结及横向比较",
     "Summary": "热图（heatmap）可将离散的二维平面数据直观地可视化，由宏观上地区的GDP、房价、人口密度、气温，到日常的某单元楼用户耗电量、笔记本电脑发热情况，再到微观上材料的光吸收强度等，这些数据都可以用 heatmap 展现。在这篇《Screening two-dimensional pyroelectric materials based on pentagonal chains with large shift current》文献精析里（ 文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y ），作者将体光…"
@@ -1284,7 +1284,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/668044775",
     "CreatedAt": 1700708881,
     "LikeCount": 6,
-    "CommentCount": 1,
+    "CommentCount": 0,
     "FavoriteCount": 28,
     "Title": "理论笔记 原子单位 Atomic units 和分子动力学单位 MD units：推导，计算及量纲验证",
     "Summary": "在使用计算机编程计算时，一般将原子相关量（如电子质量、普朗克常数等）直接设为1。 这样做是为了避免数值计算过程中出现太小的数，或者取倒数后出现太大的数，导致结果发散。1. 原子单位总结：Atomic Units (a.u.)对应常用单位及数值物理含义1 a.u. of mass9.10956e-31 kg电子质量1 a.u. of charge-1.602176634e-19 C电子电荷1 a.u. of action1.05457181764e-34 J·s约化普朗克常数1 a.u. of permitty1.112650e-10 F/m4*pi*真…"
@@ -1294,7 +1294,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/657229195",
     "CreatedAt": 1695606236,
     "LikeCount": 23,
-    "CommentCount": 3,
+    "CommentCount": 0,
     "FavoriteCount": 44,
     "Title": "计算工具 engwin.py：能带分析、wannier90解纠缠",
     "Summary": "在使用 Wannier90 对 DFT 能带进行 wannier 紧束缚拟合时，需要对选取的能带解纠缠。例如一个双层蓝磷体系的 POSCAR 内含 4 个原子，我们想投影其所有的 s 和 p 轨道，经过 fatband 分析发现应该拟合第 1 条到第 16 条能带（感谢 @郭麒麟 的提醒）。如果第16条能带和其它能带互相纠缠，要想光靠肉眼来区分第16条能带的最大值和第17条能带最小值以找到解纠缠窗口是非常困难的。这里给出一个好用的能带处理程序“engwin.py”： Git…"
@@ -1304,7 +1304,7 @@
     "Url": "https://zhuanlan.zhihu.com/p/656334259",
     "CreatedAt": 1695027948,
     "LikeCount": 32,
-    "CommentCount": 3,
+    "CommentCount": 0,
     "FavoriteCount": 37,
     "Title": "文献精析 体光伏效应：含五边形链状结构的二维热释电材料CuXX'Y",
     "Summary": "2023年7月，Phys. Rev. Materials 在线发表了北京交通大学郭亚光副教授课题组的研究论文：《Screening two-dimensional pyroelectric materials based on pentagonal chains with large shift current》。 摘要：本文作者在二维材料数据库 C2DB 中，采用高通量搜索算法，筛选出了一系列含五边形链的二维热释电材料，重点从位移电流理论（shift current）出发，研究了这类材料的体光伏效应（Bulk Photovoltaic Effect）、稳定性以…"
