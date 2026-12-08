@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T23:41:39.614536+00:00",
+  "generated_at": "2026-12-08T07:23:03.790509+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -9,9 +9,9 @@
       "article": 64,
       "pin": 8
     },
-    "likes": 1437,
+    "likes": 1436,
     "favorites": 3375,
-    "comments": 113
+    "comments": 100
   },
   "categories": [
     {
@@ -262,7 +262,7 @@
       "created_date": "2026-09-20",
       "likes": 20,
       "favorites": 42,
-      "comments": 1,
+      "comments": 0,
       "category": {
         "id": "symmetry",
         "label": "群论与对称性",
@@ -390,7 +390,7 @@
       "created_date": "2026-08-20",
       "likes": 31,
       "favorites": 77,
-      "comments": 5,
+      "comments": 0,
       "category": {
         "id": "other",
         "label": "其他",
@@ -454,7 +454,7 @@
       "created_date": "2026-08-16",
       "likes": 3,
       "favorites": 0,
-      "comments": 1,
+      "comments": 0,
       "category": {
         "id": "essays",
         "label": "阅读与随笔",
@@ -534,7 +534,7 @@
       "created_date": "2026-08-14",
       "likes": 11,
       "favorites": 47,
-      "comments": 1,
+      "comments": 0,
       "category": {
         "id": "tools",
         "label": "科研工具与工作流",
@@ -678,7 +678,7 @@
       "created_date": "2026-08-10",
       "likes": 2,
       "favorites": 7,
-      "comments": 1,
+      "comments": 0,
       "category": {
         "id": "opensource",
         "label": "开源与个人项目",
@@ -726,7 +726,7 @@
       "created_date": "2026-08-09",
       "likes": 12,
       "favorites": 20,
-      "comments": 1,
+      "comments": 0,
       "category": {
         "id": "skyrmions",
         "label": "磁性斯格明子",
@@ -886,7 +886,7 @@
       "created_date": "2026-08-05",
       "likes": 40,
       "favorites": 159,
-      "comments": 3,
+      "comments": 0,
       "category": {
         "id": "tools",
         "label": "科研工具与工作流",
@@ -1220,7 +1220,7 @@
       "content_type": "answer",
       "created_at": 1755528037,
       "created_date": "2025-08-18",
-      "likes": 32,
+      "likes": 31,
       "favorites": 47,
       "comments": 1,
       "category": {
