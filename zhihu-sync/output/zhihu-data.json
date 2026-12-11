@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T10:06:48.826983+00:00",
+  "generated_at": "2026-12-11T03:08:38.837776+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1438,
-    "favorites": 3380,
+    "favorites": 3383,
     "comments": 113
   },
   "categories": [
@@ -261,7 +261,7 @@
       "created_at": 1789892379,
       "created_date": "2026-09-20",
       "likes": 20,
-      "favorites": 42,
+      "favorites": 43,
       "comments": 1,
       "category": {
         "id": "symmetry",
@@ -597,7 +597,7 @@
       "created_at": 1786501927,
       "created_date": "2026-08-12",
       "likes": 48,
-      "favorites": 125,
+      "favorites": 126,
       "comments": 0,
       "category": {
         "id": "condensed",
@@ -1941,7 +1941,7 @@
       "created_at": 1707034001,
       "created_date": "2024-02-04",
       "likes": 36,
-      "favorites": 62,
+      "favorites": 63,
       "comments": 0,
       "category": {
         "id": "symmetry",
