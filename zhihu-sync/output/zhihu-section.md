@@ -1,6 +1,6 @@
 ## Zhihu Creations（融合进 Posts & Notes）
 
-> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1438 赞 / 3383 藏 · 更新于 2026-12-11
+> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1438 赞 / 3383 藏 · 更新于 2026-12-12
 
 ### 铁电与极化 Ferroelectricity & Polarization（20 条）
 
