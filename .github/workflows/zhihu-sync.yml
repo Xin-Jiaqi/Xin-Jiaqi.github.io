@@ -43,6 +43,11 @@ permissions:
   issues: write
   pull-requests: write
 
+# Serialize syncs so a fresh checkout sees the latest published data.
+concurrency:
+  group: zhihu-sync-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: macos-latest
@@ -127,7 +132,7 @@ jobs:
             echo "无内容变化，跳过提交"
             exit 0
           fi
-          BRANCH="zhihu-sync/auto-$(date +%Y%m%d-%H%M%S)"
+          BRANCH="zhihu-sync/auto-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
           git checkout -b "$BRANCH"
           git commit -m "chore(zhihu): 自动同步知乎创作（$(date +%F)）"
           git push -u origin "$BRANCH"
