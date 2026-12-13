@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:40:29.569211+00:00",
+  "generated_at": "2026-12-13T01:54:29.696947+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1438,
-    "favorites": 3384,
+    "favorites": 3386,
     "comments": 113
   },
   "categories": [
@@ -469,7 +469,7 @@
       "created_at": 1786846496,
       "created_date": "2026-08-16",
       "likes": 9,
-      "favorites": 30,
+      "favorites": 31,
       "comments": 0,
       "category": {
         "id": "other",
@@ -789,7 +789,7 @@
       "created_at": 1786074679,
       "created_date": "2026-08-07",
       "likes": 12,
-      "favorites": 36,
+      "favorites": 37,
       "comments": 0,
       "category": {
         "id": "skyrmions",
