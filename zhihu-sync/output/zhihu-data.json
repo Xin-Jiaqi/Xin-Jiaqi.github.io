@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T01:54:29.696947+00:00",
+  "generated_at": "2026-12-14T01:39:33.551113+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1438,
-    "favorites": 3386,
+    "favorites": 3389,
     "comments": 113
   },
   "categories": [
@@ -261,7 +261,7 @@
       "created_at": 1789892379,
       "created_date": "2026-09-20",
       "likes": 20,
-      "favorites": 43,
+      "favorites": 44,
       "comments": 1,
       "category": {
         "id": "symmetry",
@@ -1781,7 +1781,7 @@
       "created_at": 1722067165,
       "created_date": "2024-07-27",
       "likes": 153,
-      "favorites": 522,
+      "favorites": 524,
       "comments": 15,
       "category": {
         "id": "tools",
