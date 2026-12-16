@@ -1,6 +1,6 @@
 ## Zhihu Creations（融合进 Posts & Notes）
 
-> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1442 赞 / 3392 藏 · 更新于 2026-12-16
+> 由知乎开放平台 Zhihu CLI 自动同步 · 共 131 条创作 · 累计 1442 赞 / 3393 藏 · 更新于 2026-12-16
 
 ### 铁电与极化 Ferroelectricity & Polarization（20 条）
 
@@ -107,7 +107,7 @@
 - [计算工具 PDFMathTranslate：能够保留英文文献排版的翻译工具](https://zhuanlan.zhihu.com/p/13168716240) · 文章 · 2024-12-17 · 赞 9 · 藏 30
 - [写论文常用的看起来逼格满满的词汇、句式都有哪些？](https://www.zhihu.com/answer/56727562151) · 回答 · 2024-12-16 · 赞 6 · 藏 26
 - [英文论文写作句式积累（长期更新）](https://zhuanlan.zhihu.com/p/12890957064) · 文章 · 2024-12-16 · 赞 7 · 藏 18
-- [有哪些好用的zotero插件?](https://www.zhihu.com/answer/3575313981) · 回答 · 2024-07-27 · 赞 153 · 藏 524
+- [有哪些好用的zotero插件?](https://www.zhihu.com/answer/3575313981) · 回答 · 2024-07-27 · 赞 153 · 藏 525
 - [计算工具 论文阅读 Zotero & GPT：配置、资源分享及避坑心得](https://zhuanlan.zhihu.com/p/711243587) · 文章 · 2024-07-27 · 赞 24 · 藏 42
 - [有什么好用的学术论文写作辅助工具?](https://www.zhihu.com/answer/3415249955) · 回答 · 2024-03-01 · 赞 2 · 藏 5
 - [计算工具 科研论文写作之 pix2tex：将数学公式图片转化为 LaTeX 代码](https://zhuanlan.zhihu.com/p/684716524) · 文章 · 2024-03-01 · 赞 23 · 藏 87
