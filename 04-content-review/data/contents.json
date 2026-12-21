@@ -15,7 +15,7 @@
     "CreatedAt": 1794836217,
     "LikeCount": 6,
     "CommentCount": 0,
-    "FavoriteCount": 17,
+    "FavoriteCount": 19,
     "Title": "二维及层状材料数据库总览（2026）",
     "Summary": "我按研究问题整理了相关二维材料数据库与专题数据集，列出各自的用途、网址、下载方式和代表论文。 目录单层材料：C2DB、MC2D、2DMatPedia、JARVIS-DFT、V2DB双层与异质结：BiDB、HetDB、Tony Low 组异质结库、JARVIS-Hetero扭转与莫尔体系：理论可扭转材料数据库、SAMBA插层材料：层状插层化合物库、C2DB 自插层子集拓扑与磁性：2D-TQCDB、Materials Cloud 二维拓扑绝缘体库、Altermagnets Database缺陷、合金与表面修饰：QPOD…"
   },
@@ -35,7 +35,7 @@
     "CreatedAt": 1791359088,
     "LikeCount": 7,
     "CommentCount": 0,
-    "FavoriteCount": 15,
+    "FavoriteCount": 16,
     "Title": "从二维材料数据库中系统筛选“可扭转”体系：moiré 材料分类与数据库｜Science 2026",
     "Summary": "前言Yi Jiang, Urko Petralanda, Hanqi Pi, Grigorii Skorupskii, et al., 2D theoretically twistable material database, Science 393, eadu1550 (2026). DOI: 10.1126/science.adu15502026 年，Yi Jiang 等在 Science 发表 2D theoretically twistable material database，从已有二维材料数据库出发，系统寻找适合构造扭转双层和 moiré 体系的二维材料。作者最终得到 61 个可扭转半金属和 1568 个可扭转绝缘体，并按照布拉菲…"
   },
@@ -103,9 +103,9 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2085040442207425534",
     "CreatedAt": 1789892379,
-    "LikeCount": 20,
+    "LikeCount": 22,
     "CommentCount": 1,
-    "FavoriteCount": 44,
+    "FavoriteCount": 45,
     "Title": "物理生如何系统地学习必要的群论？",
     "Summary": "系列导航： 01 双层堆叠铁电理论 General Theory for Bilayer Stacking Ferroelectricity 02 BSF 理论的完善与铁电切换 Enhanced Theoretical Framework for Bilayer Stacking Ferroelectricity 03 Slidetronics 与滑移切换（本文） Theory of Slidetronics in Ferroelectric van der Waals Layers 04 滑移铁电中的非同步 BPVE Non-synchronous Bulk Photovoltaic Effect in Two-Dimensional Interlayer-Sliding Ferroelectrics …"
   },
@@ -183,7 +183,7 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2073761747710883157",
     "CreatedAt": 1787203329,
-    "LikeCount": 31,
+    "LikeCount": 33,
     "CommentCount": 5,
     "FavoriteCount": 77,
     "Title": "二维磁性材料有哪些可以研究的方向？",
@@ -313,9 +313,9 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2070819854018417107",
     "CreatedAt": 1786501927,
-    "LikeCount": 48,
+    "LikeCount": 51,
     "CommentCount": 0,
-    "FavoriteCount": 127,
+    "FavoriteCount": 168,
     "Title": "物理学里面的自旋轨道耦合应该怎样理解呢？",
     "Summary": "交错磁性（altermagnetism）这几年迅速成为凝聚态物理中的热门概念。它最吸引人的地方，是把两个过去常常绑定在一起的印象拆开了：一方面，体系像反铁磁体一样具有完全补偿的磁矩，净磁化可以为零；另一方面，它又能像铁磁体一样，在动量空间出现很强的自旋劈裂、产生自旋极化输运，并在合适的磁对称性下支持 anomalous Hall 等时间反演奇响应。 2022 年，Šmejkal、Sinova 和 Jungwirth 在 Physical Review X 发表 Perspectiv…"
   },
@@ -485,7 +485,7 @@
     "CreatedAt": 1785916519,
     "LikeCount": 11,
     "CommentCount": 0,
-    "FavoriteCount": 34,
+    "FavoriteCount": 35,
     "Title": "如何看待2026年7月31日发布的deepseek v4-flash更新？",
     "Summary": "个人的 Zotero + DeepSeek-V4-Flash 配置过程记录及总结,全程只需 10 分钟。三个组件,各司其职 组件 作用 成本 Zotero 文献管理,PDF 阅读器 免费开源 DeepSeek API 大模型大脑,负责理解、总结 按量计费,极便宜 llm-for-zotero 插件 桥梁,让 AI 长在 Zotero 里 免费开源 为什么选 DeepSeek 而不是 ChatGPT? 便宜: -V4-Flash 读一篇论文的成本大约几分钱,充 10 块钱能用很久;中文好:生成的摘要、笔记是地道的中文,对中文研究者极度…"
   },
@@ -493,9 +493,9 @@
     "ContentType": "article",
     "Url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
     "CreatedAt": 1785916518,
-    "LikeCount": 40,
+    "LikeCount": 42,
     "CommentCount": 3,
-    "FavoriteCount": 160,
+    "FavoriteCount": 162,
     "Title": "给 Zotero 装上 DeepSeek-V4-Flash",
     "Summary": "个人的 Zotero + DeepSeek-V4-Flash 配置过程记录及总结,全程只需 10 分钟。三个组件,各司其职 组件 作用 成本 Zotero 文献管理,PDF 阅读器 免费开源 DeepSeek API 大模型大脑,负责理解、总结 按量计费,极便宜 llm-for-zotero 插件 桥梁,让 AI 长在 Zotero 里 免费开源 为什么选 DeepSeek 而不是 ChatGPT? 便宜: -V4-Flash 读一篇论文的成本大约几分钱,充 10 块钱能用很久;中文好:生成的摘要、笔记是地道的中文,对中文研究者极度…"
   },
@@ -505,7 +505,7 @@
     "CreatedAt": 1785585193,
     "LikeCount": 8,
     "CommentCount": 0,
-    "FavoriteCount": 22,
+    "FavoriteCount": 23,
     "Title": "算滑移铁电翻转怎么找顺电相和铁电相?",
     "Summary": "读 Bennett 等人发表于 Physical Review Letters 的工作：Stacking-Engineered Ferroelectricity and Multiferroic Order in van der Waals Magnets文献信息：D. Bennett, G. Martínez-Carracedo, X. He, J. Ferrer, P. Ghosez, R. Comin, and E. Kaxiras, Stacking-Engineered Ferroelectricity and Multiferroic Order in van der Waals Magnets, Phys. Rev. Lett. 133, 246703 (2024). 把两张原子级薄层叠在一起时，层与层之…"
   },
@@ -1055,7 +1055,7 @@
     "CreatedAt": 1722067165,
     "LikeCount": 153,
     "CommentCount": 15,
-    "FavoriteCount": 524,
+    "FavoriteCount": 525,
     "Title": "有哪些好用的zotero插件?",
     "Summary": "[图片] 前言：一直以来，我不论是管理文献抑或是做笔记，都是用 Notion，因为自定义程度高。但是在前几天，好兄弟跟我安利说，zotero 的内置了 GPT，读文章可以试试，直接输入pdf随便问。因此空闲时间我就在网上找了找资料，边配置边记录了过程以及踩的坑。 网站资源：Awesome GPT for Zotero 的项目主页：https://github.com/MuiseDestiny/zotero-gpt Zotero 中文社区关于 Awesome GPT 的介绍：Zotero 中文社区 视频配置教程：https://b23.tv/ycA0RdJ （我是跟着这…"
   },
@@ -1295,7 +1295,7 @@
     "CreatedAt": 1695606236,
     "LikeCount": 23,
     "CommentCount": 3,
-    "FavoriteCount": 44,
+    "FavoriteCount": 46,
     "Title": "计算工具 engwin.py：能带分析、wannier90解纠缠",
     "Summary": "在使用 Wannier90 对 DFT 能带进行 wannier 紧束缚拟合时，需要对选取的能带解纠缠。例如一个双层蓝磷体系的 POSCAR 内含 4 个原子，我们想投影其所有的 s 和 p 轨道，经过 fatband 分析发现应该拟合第 1 条到第 16 条能带（感谢 @郭麒麟 的提醒）。如果第16条能带和其它能带互相纠缠，要想光靠肉眼来区分第16条能带的最大值和第17条能带最小值以找到解纠缠窗口是非常困难的。这里给出一个好用的能带处理程序“engwin.py”： Git…"
   },
