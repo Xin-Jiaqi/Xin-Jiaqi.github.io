@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:43:42.921484+00:00",
+  "generated_at": "2026-12-22T17:27:34.222395+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1447,
-    "favorites": 3440,
+    "favorites": 3441,
     "comments": 114
   },
   "categories": [
@@ -149,7 +149,7 @@
       "created_at": 1791359088,
       "created_date": "2026-10-07",
       "likes": 7,
-      "favorites": 16,
+      "favorites": 17,
       "comments": 0,
       "category": {
         "id": "twod",
