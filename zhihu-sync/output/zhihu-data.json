@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T16:07:25.903904+00:00",
+  "generated_at": "2026-12-27T01:08:44.714986+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -9,7 +9,7 @@
       "article": 64,
       "pin": 8
     },
-    "likes": 1449,
+    "likes": 1450,
     "favorites": 3450,
     "comments": 114
   },
@@ -596,7 +596,7 @@
       "content_type": "answer",
       "created_at": 1786501927,
       "created_date": "2026-08-12",
-      "likes": 51,
+      "likes": 52,
       "favorites": 169,
       "comments": 0,
       "category": {
