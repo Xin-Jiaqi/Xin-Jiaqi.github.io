@@ -35,7 +35,7 @@
     "CreatedAt": 1791359088,
     "LikeCount": 7,
     "CommentCount": 0,
-    "FavoriteCount": 16,
+    "FavoriteCount": 17,
     "Title": "从二维材料数据库中系统筛选“可扭转”体系：moiré 材料分类与数据库｜Science 2026",
     "Summary": "前言Yi Jiang, Urko Petralanda, Hanqi Pi, Grigorii Skorupskii, et al., 2D theoretically twistable material database, Science 393, eadu1550 (2026). DOI: 10.1126/science.adu15502026 年，Yi Jiang 等在 Science 发表 2D theoretically twistable material database，从已有二维材料数据库出发，系统寻找适合构造扭转双层和 moiré 体系的二维材料。作者最终得到 61 个可扭转半金属和 1568 个可扭转绝缘体，并按照布拉菲…"
   },
@@ -313,9 +313,9 @@
     "ContentType": "answer",
     "Url": "https://www.zhihu.com/answer/2070819854018417107",
     "CreatedAt": 1786501927,
-    "LikeCount": 51,
+    "LikeCount": 53,
     "CommentCount": 0,
-    "FavoriteCount": 168,
+    "FavoriteCount": 170,
     "Title": "物理学里面的自旋轨道耦合应该怎样理解呢？",
     "Summary": "交错磁性（altermagnetism）这几年迅速成为凝聚态物理中的热门概念。它最吸引人的地方，是把两个过去常常绑定在一起的印象拆开了：一方面，体系像反铁磁体一样具有完全补偿的磁矩，净磁化可以为零；另一方面，它又能像铁磁体一样，在动量空间出现很强的自旋劈裂、产生自旋极化输运，并在合适的磁对称性下支持 anomalous Hall 等时间反演奇响应。 2022 年，Šmejkal、Sinova 和 Jungwirth 在 Physical Review X 发表 Perspectiv…"
   },
@@ -365,7 +365,7 @@
     "CreatedAt": 1786328866,
     "LikeCount": 2,
     "CommentCount": 1,
-    "FavoriteCount": 7,
+    "FavoriteCount": 8,
     "Title": "用 Zhihu CLI 把知乎账号做成了一套自动化系统：5 个真实工具 & 可复现演示",
     "Summary": "以前我在知乎发完文章，很少回去看它。数据都在知乎上：赞、藏、评论，想知道账号整体情况，只能一页页翻。前段时间看到知乎开放平台出了 Zhihu CLI，只读，能搜索、看热榜、读自己账号的数据。我配置好 Access Secret 之后，跑的第一条命令是这个： zhihu-cli me contents --limit 3返回的是 JSON。每一条内容都带标题、摘要、赞、藏、评论，是结构化字段，最后一行写着 Totals=91。也就是说，这一条命令把我账号里全部 91 条创作…"
   },
@@ -493,9 +493,9 @@
     "ContentType": "article",
     "Url": "https://zhuanlan.zhihu.com/p/2068364136807927941",
     "CreatedAt": 1785916518,
-    "LikeCount": 42,
-    "CommentCount": 3,
-    "FavoriteCount": 162,
+    "LikeCount": 44,
+    "CommentCount": 4,
+    "FavoriteCount": 172,
     "Title": "给 Zotero 装上 DeepSeek-V4-Flash",
     "Summary": "个人的 Zotero + DeepSeek-V4-Flash 配置过程记录及总结,全程只需 10 分钟。三个组件,各司其职 组件 作用 成本 Zotero 文献管理,PDF 阅读器 免费开源 DeepSeek API 大模型大脑,负责理解、总结 按量计费,极便宜 llm-for-zotero 插件 桥梁,让 AI 长在 Zotero 里 免费开源 为什么选 DeepSeek 而不是 ChatGPT? 便宜: -V4-Flash 读一篇论文的成本大约几分钱,充 10 块钱能用很久;中文好:生成的摘要、笔记是地道的中文,对中文研究者极度…"
   },
@@ -585,7 +585,7 @@
     "CreatedAt": 1781769486,
     "LikeCount": 1,
     "CommentCount": 0,
-    "FavoriteCount": 1,
+    "FavoriteCount": 2,
     "Title": "用 Mole 清理 Mac：命令行新手也能上手的一次记录",
     "Summary": "我以前不太敢用命令行清理 Mac。原因很简单：不熟 Unix，看到 sudo、Library、.cache 这些东西就怕误删文件。这次试了一下 Mole。它是一个 macOS 终端维护工具，命令行版本免费开源，可以清理缓存、查看系统状态、分析磁盘空间，也可以辅助卸载 App 残留。我的体验是：只要先用 --dry-run 预览，它对新手还算友好。一、这个工具是干什么的？Mole 的命令入口是： mo常用命令主要就几个： 命令 作用 mo status 查看 CPU、内存、磁…"
   },
@@ -595,7 +595,7 @@
     "CreatedAt": 1779890721,
     "LikeCount": 16,
     "CommentCount": 2,
-    "FavoriteCount": 53,
+    "FavoriteCount": 54,
     "Title": "WannSymm 安装与使用教程",
     "Summary": "作者：辛嘉琪 单位：北京交通大学物理系 邮箱：jiaqixin2@bjtu.edu.cnWannSymm 信息WannSymm 是一个用于 Wannier 轨道对称性分析和 Wannier 哈密顿量对称化的程序。它可以读取 Wannier90 输出的实空间哈密顿量 *_hr.dat，结合晶体结构的对称性操作，对 tight-binding 哈密顿量进行对称化，输出新的 *_symmed_hr.dat 文件。GitHub 地址： https://github.com/ccao/WannSymm 论文信息： G.-X. Zhi, C.-C. Xu, S.-Q. Wu, F.-L. Ning and Chao Cao…"
   },
@@ -615,7 +615,7 @@
     "CreatedAt": 1779697885,
     "LikeCount": 25,
     "CommentCount": 0,
-    "FavoriteCount": 32,
+    "FavoriteCount": 33,
     "Title": "我开源了一个极简个人学术主页模板",
     "Summary": "最近给自己做了一个个人学术主页，用来集中展示论文、GitHub 项目、科研笔记和一些公开文章。 我的主页效果在这里： https://xin-jiaqi.github.io/ 做完之后，我把其中的个人信息删掉，整理成了一个可以复用的通用模板： https://github.com/Xin-Jiaqi/minimal-academic-homepage 这个模板的目标很简单：不用复杂框架，不用配置环境，只用一个 index.html 和一个 assets 文件夹，就能搭一个简洁、响应式、适合研究生和科研人员使用的个人学术主页。 [图片] 1. 为什么做这个主页？我之…"
   },
