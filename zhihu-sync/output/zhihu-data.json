@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T01:54:20.512631+00:00",
+  "generated_at": "2026-12-28T20:41:12.629916+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1451,
-    "favorites": 3456,
+    "favorites": 3462,
     "comments": 114
   },
   "categories": [
@@ -325,7 +325,7 @@
       "created_at": 1789482647,
       "created_date": "2026-09-15",
       "likes": 31,
-      "favorites": 37,
+      "favorites": 38,
       "comments": 0,
       "category": {
         "id": "symmetry",
@@ -885,7 +885,7 @@
       "created_at": 1785916518,
       "created_date": "2026-08-05",
       "likes": 44,
-      "favorites": 171,
+      "favorites": 175,
       "comments": 4,
       "category": {
         "id": "tools",
@@ -1077,7 +1077,7 @@
       "created_at": 1779697885,
       "created_date": "2026-05-25",
       "likes": 25,
-      "favorites": 32,
+      "favorites": 33,
       "comments": 0,
       "category": {
         "id": "opensource",
