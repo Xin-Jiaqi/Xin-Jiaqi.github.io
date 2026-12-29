@@ -16,3 +16,5 @@ jobs:
         with:
           python-version: "3.14"
       - run: python tests/validate_site.py
+      - run: python -m unittest discover -s zhihu-sync/tests
+      - run: python zhihu-sync/tests/validate_zhihu.py zhihu-sync/output/zhihu-section.html zhihu-sync/output/zhihu-data.json

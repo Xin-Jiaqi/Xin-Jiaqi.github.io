@@ -45,7 +45,7 @@ def inject(site_text: str, fragment_text: str) -> tuple[str, bool]:
     has_markers = NOTES_START_MARKER in site_text
     if has_markers:
         pattern = re.compile(re.escape(NOTES_START_MARKER) + r".*?" + re.escape(NOTES_END_MARKER), re.S)
-        new_text = pattern.sub(fragment_text, site_text, count=1)
+        new_text = pattern.sub(lambda _: fragment_text.rstrip("\n"), site_text, count=1)
         # 归一化：END 标记后最多保留一个换行，保证重复注入幂等
         new_text = re.sub(r"(" + re.escape(NOTES_END_MARKER) + r")\n{2,}", r"\1\n", new_text)
         return new_text, True

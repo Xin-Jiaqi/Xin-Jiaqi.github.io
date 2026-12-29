@@ -37,17 +37,25 @@
 - [为什么人们如此关心激子（exciton）？](https://www.zhihu.com/answer/2066855083103590254) · 回答 · 2026-08-01 · 赞 35 · 藏 67
 - [暗激子产生强位移电流：Excitonic Shift Current in Monolayer MoS2](https://zhuanlan.zhihu.com/p/2066854344708855533) · 文章 · 2026-08-01 · 赞 0 · 藏 1
 
-### 二维材料与范德华 2D Materials & van der Waals（6 条）
+### 二维材料与范德华 2D Materials & van der Waals（10 条）
 
+- [二维及层状材料数据库总览（2026）](https://zhuanlan.zhihu.com/p/2105775408599786019) · 文章 · 2026-11-16 · 赞 6 · 藏 19
+- [2022年了，魔角石墨烯还有前景吗？](https://www.zhihu.com/answer/2091192267449055022) · 回答 · 2026-10-07 · 赞 1 · 藏 0
 - [从二维材料数据库中系统筛选“可扭转”体系：moiré 材料分类与数据库｜Science 2026](https://zhuanlan.zhihu.com/p/2091191574411613301) · 文章 · 2026-10-07 · 赞 7 · 藏 17
+- [二维磁性材料有哪些可以研究的方向？](https://www.zhihu.com/answer/2073761747710883157) · 回答 · 2026-08-20 · 赞 33 · 藏 77
 - [二维材料？](https://www.zhihu.com/answer/2071917522409072113) · 回答 · 2026-08-15 · 赞 12 · 藏 14
+- [二维层状材料？](https://www.zhihu.com/answer/2070432734179226298) · 回答 · 2026-08-11 · 赞 4 · 藏 8
 - [二维材料的应用前景？](https://www.zhihu.com/answer/1940905944943944747) · 回答 · 2025-08-18 · 赞 31 · 藏 47
 - [二维半导体材料的研究前景？](https://www.zhihu.com/answer/3406767338) · 回答 · 2024-02-23 · 赞 8 · 藏 12
 - [文献精析 ACS Nano：范德华双层同质结嵌入同种金属原子的高通量计算及能带特性（ic-2D 材料）](https://zhuanlan.zhihu.com/p/682072052) · 文章 · 2024-02-23 · 赞 4 · 藏 2
 - [文献精析 nature communications：范德华双层同质结堆叠的高通量设计、筛选及计算（从C2DB到BiDB）](https://zhuanlan.zhihu.com/p/681969934) · 文章 · 2024-02-11 · 赞 7 · 藏 12
 
-### 计算方法与软件 Computational Methods（12 条）
+### 计算方法与软件 Computational Methods（16 条）
 
+- [有没有一个系统化的材料性能的数据库？](https://www.zhihu.com/answer/2105776404671493854) · 回答 · 2026-11-16 · 赞 3 · 藏 6
+- [如何构建高质量材料数据库？](https://www.zhihu.com/answer/2089111245370701351) · 回答 · 2026-10-01 · 赞 2 · 藏 4
+- [目前在材料科学方面有什么比较好的数据库？](https://www.zhihu.com/answer/2071161869591647794) · 回答 · 2026-08-13 · 赞 4 · 藏 12
+- [交错磁材料怎么找：AMDB & amcheck](https://zhuanlan.zhihu.com/p/2070959181562114846) · 文章 · 2026-08-13 · 赞 13 · 藏 27
 - [Research Note：单层 SnS 的紧束缚模型 arXiv](https://zhuanlan.zhihu.com/p/2065777386583487695) · 文章 · 2026-07-29 · 赞 5 · 藏 16
 - [WannSymm 安装与使用教程](https://zhuanlan.zhihu.com/p/2043081520005505959) · 文章 · 2026-05-27 · 赞 16 · 藏 54
 - [批量判断 CIF / POSCAR / VASP 结构文件的空间群、点群和晶系](https://zhuanlan.zhihu.com/p/2039095412498359945) · 文章 · 2026-05-16 · 赞 0 · 藏 4
@@ -118,8 +126,9 @@
 - [Origin、MATLAB、Python 用于科研作图，哪个最好？](https://www.zhihu.com/answer/3312520211) · 回答 · 2023-12-04 · 赞 19 · 藏 68
 - [计算工具 科研绘图之热图 heatmap：MatLab、Python、Excel 和 Orgin 绘制方法全总结及横向比较](https://zhuanlan.zhihu.com/p/670058757) · 文章 · 2023-12-04 · 赞 61 · 藏 111
 
-### AI 与编程实践 AI & Programming（7 条）
+### AI 与编程实践 AI & Programming（8 条）
 
+- [AI+材料？](https://www.zhihu.com/answer/2082578793156318956) · 回答 · 2026-09-13 · 赞 1 · 藏 7
 - [如何评价DeepSeek-V4 Flash 正式版，有哪些亮点？](https://www.zhihu.com/answer/2068368461303132163) · 回答 · 2026-08-05 · 赞 1 · 藏 1
 - [OpenCode 接入 DeepSeek V4 Flash 配置指南](https://zhuanlan.zhihu.com/p/2068368163092291981) · 文章 · 2026-08-05 · 赞 0 · 藏 2
 - [如何看待2026年7月31日发布的deepseek v4-flash更新？](https://www.zhihu.com/answer/2068364475351163843) · 回答 · 2026-08-05 · 赞 11 · 藏 35
@@ -128,8 +137,10 @@
 - [copilot试用两个月到期了，有没有免费的可以替代copilot的ai代码辅助工具？](https://www.zhihu.com/answer/56401636365) · 回答 · 2024-12-16 · 赞 3 · 藏 2
 - [计算工具 GitHub Copilot：学生认证， Visual Studio Code 拓展安装，以及额外资料](https://zhuanlan.zhihu.com/p/711699575) · 文章 · 2024-12-16 · 赞 5 · 藏 9
 
-### 凝聚态基础 Condensed Matter Basics（5 条）
+### 凝聚态基础 Condensed Matter Basics（7 条）
 
+- [电偶极/电四极跃迁的具体定义是什么？为什么叫这个名字？](https://www.zhihu.com/answer/2072265084265665825) · 回答 · 2026-08-16 · 赞 9 · 藏 31
+- [什么是“电偶极近似”？从一束光照进晶体说起](https://zhuanlan.zhihu.com/p/2070186428542330452) · 文章 · 2026-08-16 · 赞 2 · 藏 4
 - [物理学里面的自旋轨道耦合应该怎样理解呢？](https://www.zhihu.com/answer/2070819854018417107) · 回答 · 2026-08-12 · 赞 53 · 藏 170
 - [交错磁性的物理图像：从自旋子晶格到 d-wave 劈裂](https://zhuanlan.zhihu.com/p/2070819340618929436) · 文章 · 2026-08-12 · 赞 8 · 藏 20
 - [如何理解Kagome格子中的flat band？](https://www.zhihu.com/answer/1935806686838367493) · 回答 · 2025-08-04 · 赞 34 · 藏 62
@@ -149,18 +160,4 @@
 - [如何评价列夫托尔斯泰的长篇小说《复活》？](https://www.zhihu.com/answer/2066608477359837230) · 回答 · 2026-07-31 · 赞 0 · 藏 0
 - [信仰有许多种，灵魂却只有一种](https://zhuanlan.zhihu.com/p/2066608175764263933) · 文章 · 2026-07-31 · 赞 0 · 藏 0
 - [为什么微信读书这么良心？](https://www.zhihu.com/answer/2041511535806342798) · 回答 · 2026-05-23 · 赞 10 · 藏 11
-
-### 其他 Others（11 条）
-
-- [有没有一个系统化的材料性能的数据库？](https://www.zhihu.com/answer/2105776404671493854) · 回答 · 2026-11-16 · 赞 3 · 藏 6
-- [二维及层状材料数据库总览（2026）](https://zhuanlan.zhihu.com/p/2105775408599786019) · 文章 · 2026-11-16 · 赞 6 · 藏 19
-- [2022年了，魔角石墨烯还有前景吗？](https://www.zhihu.com/answer/2091192267449055022) · 回答 · 2026-10-07 · 赞 1 · 藏 0
-- [如何构建高质量材料数据库？](https://www.zhihu.com/answer/2089111245370701351) · 回答 · 2026-10-01 · 赞 2 · 藏 4
-- [AI+材料？](https://www.zhihu.com/answer/2082578793156318956) · 回答 · 2026-09-13 · 赞 1 · 藏 7
-- [二维磁性材料有哪些可以研究的方向？](https://www.zhihu.com/answer/2073761747710883157) · 回答 · 2026-08-20 · 赞 33 · 藏 77
-- [电偶极/电四极跃迁的具体定义是什么？为什么叫这个名字？](https://www.zhihu.com/answer/2072265084265665825) · 回答 · 2026-08-16 · 赞 9 · 藏 31
-- [什么是“电偶极近似”？从一束光照进晶体说起](https://zhuanlan.zhihu.com/p/2070186428542330452) · 文章 · 2026-08-16 · 赞 2 · 藏 4
-- [目前在材料科学方面有什么比较好的数据库？](https://www.zhihu.com/answer/2071161869591647794) · 回答 · 2026-08-13 · 赞 4 · 藏 12
-- [交错磁材料怎么找：AMDB & amcheck](https://zhuanlan.zhihu.com/p/2070959181562114846) · 文章 · 2026-08-13 · 赞 13 · 藏 27
-- [二维层状材料？](https://www.zhihu.com/answer/2070432734179226298) · 回答 · 2026-08-11 · 赞 4 · 藏 8
 

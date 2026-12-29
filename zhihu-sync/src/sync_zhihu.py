@@ -174,11 +174,18 @@ def fetch_all(cli: str, content_type: str) -> list[dict]:
         batch = data.get("Items") or []
         items.extend(batch)
         paging = data.get("Paging") or {}
-        total = paging.get("Totals", total)
-        if not paging.get("IsEnd", True) and paging.get("NextOffset") is not None:
-            offset = int(paging["NextOffset"])
-        else:
+        if paging.get("Totals") is not None:
+            total = int(paging["Totals"])
+        if paging.get("IsEnd", True):
+            if total is not None and len(items) < total:
+                raise ValueError("知乎创作分页不完整，保留已有数据")
             break
+        if not batch or paging.get("NextOffset") is None:
+            raise ValueError("知乎创作分页缺少内容或下一页位置")
+        next_offset = int(paging["NextOffset"])
+        if next_offset <= offset:
+            raise ValueError("知乎创作分页位置没有前进")
+        offset = next_offset
         if total is not None and len(items) >= total:
             break
     return items
@@ -198,6 +205,8 @@ def load_or_fetch(args: argparse.Namespace, cli: str) -> tuple[list[dict], bool]
         except (KeyError, ValueError, json.JSONDecodeError):
             pass
     print(f"[info] 抓取本人创作（type={args.type}）…")
+    if not Path(cli).is_file():
+        sys.exit(f"[错误] 找不到 zhihu-cli：{cli}（可用 --cli 或 $ZHIHU_CLI 指定）")
     items = fetch_all(cli, args.type)
     cache_dir.mkdir(parents=True, exist_ok=True)
     cache_file.write_text(json.dumps(
@@ -209,7 +218,7 @@ def load_or_fetch(args: argparse.Namespace, cli: str) -> tuple[list[dict], bool]
 def fmt_date(ts: int | None) -> str:
     if not ts:
         return "—"
-    return datetime.datetime.fromtimestamp(ts).strftime("%Y-%m-%d")
+    return datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d")
 
 
 def summarize(items: list[dict]) -> dict:
@@ -337,8 +346,6 @@ def render_json(items: list[dict], categories: list[dict], cat_counts: dict[str,
 def main() -> int:
     args = parse_args()
     cli = os.path.expanduser(args.cli)
-    if not Path(cli).is_file():
-        sys.exit(f"[错误] 找不到 zhihu-cli：{cli}（可用 --cli 或 $ZHIHU_CLI 指定）")
     categories, exclude_types, per, match_fields = load_categories(args)
     if args.limit is None:
         args.limit = per
@@ -385,6 +392,8 @@ def main() -> int:
 
     summary = summarize(items)
     generated_at = datetime.datetime.now(datetime.timezone.utc)
+    if args.from_json and raw.get("generated_at"):
+        generated_at = datetime.datetime.fromisoformat(raw["generated_at"])
     print(f"[info] {'缓存' if from_cache else '新抓取'}：{summary['total']} 条创作，"
           f"累计 {summary['likes']} 赞 / {summary['favorites']} 藏")
     for cid, n in sorted(cat_counts.items(), key=lambda x: -x[1]):
