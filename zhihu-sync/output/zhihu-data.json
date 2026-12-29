@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T20:41:12.629916+00:00",
+  "generated_at": "2026-12-29T04:06:08.290678+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -10,7 +10,7 @@
       "pin": 8
     },
     "likes": 1451,
-    "favorites": 3462,
+    "favorites": 3465,
     "comments": 114
   },
   "categories": [
@@ -885,7 +885,7 @@
       "created_at": 1785916518,
       "created_date": "2026-08-05",
       "likes": 44,
-      "favorites": 175,
+      "favorites": 178,
       "comments": 4,
       "category": {
         "id": "tools",
