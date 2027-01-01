@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:45:53.584513+00:00",
+  "generated_at": "2027-01-01T17:59:50.659469+00:00",
   "source": "zhihu-cli me contents",
   "total": 131,
   "summary": {
@@ -9,8 +9,8 @@
       "article": 64,
       "pin": 8
     },
-    "likes": 1455,
-    "favorites": 3474,
+    "likes": 1457,
+    "favorites": 3476,
     "comments": 114
   },
   "categories": [
@@ -590,7 +590,7 @@
       "content_type": "answer",
       "created_at": 1786501927,
       "created_date": "2026-08-12",
-      "likes": 56,
+      "likes": 58,
       "favorites": 173,
       "comments": 0,
       "category": {
@@ -879,7 +879,7 @@
       "created_at": 1785916518,
       "created_date": "2026-08-05",
       "likes": 44,
-      "favorites": 182,
+      "favorites": 183,
       "comments": 4,
       "category": {
         "id": "tools",
@@ -1247,7 +1247,7 @@
       "created_at": 1755353544,
       "created_date": "2025-08-16",
       "likes": 2,
-      "favorites": 0,
+      "favorites": 1,
       "comments": 0,
       "category": {
         "id": "essays",
